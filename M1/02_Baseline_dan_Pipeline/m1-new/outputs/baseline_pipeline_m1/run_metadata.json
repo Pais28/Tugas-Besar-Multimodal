@@ -1,0 +1,44 @@
+{
+  "created_at_jakarta": "2026-11-13T04:35:17.169006+07:00",
+  "device": "cpu",
+  "seed": 42,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "Pillow": "12.3.0",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.22.2"
+  },
+  "models": {
+    "image_and_english_text": "sentence-transformers/clip-ViT-B-32",
+    "image_revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "indonesian_text": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+    "text_id_revision": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "split_rows": {
+    "train": 2072,
+    "val": 275
+  },
+  "cache": {
+    "train": "/Users/glutto/Documents/InformaticsEngineering/DeepMultimodalLearning/Final Project/Tugas-Besar-Multimodal/M1/02_Baseline_dan_Pipeline/m1-new/outputs/baseline_pipeline_m1/cache_embeddings/train_embeddings.npz",
+    "train_cache_used": false,
+    "val": "/Users/glutto/Documents/InformaticsEngineering/DeepMultimodalLearning/Final Project/Tugas-Besar-Multimodal/M1/02_Baseline_dan_Pipeline/m1-new/outputs/baseline_pipeline_m1/cache_embeddings/val_embeddings.npz"
+  },
+  "evaluation": {
+    "split": "val",
+    "directions": [
+      "image_to_text_id",
+      "text_id_to_image",
+      "image_to_text_en",
+      "text_en_to_image"
+    ],
+    "recall_ks": [
+      1,
+      5,
+      10
+    ],
+    "map_k": 10,
+    "top_k": 10
+  }
+}
