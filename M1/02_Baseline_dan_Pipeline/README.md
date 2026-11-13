@@ -258,4 +258,4 @@ Notebook menggunakan `SEED = 42`, revision model yang dipatok, dan mencatat konf
 
 ## 10. Link Github
 
-https://github.com/Pais28/Tugas-Besar-Multimodal
+Repository Tugas Besar Multimodal: [Tugas-Besar-Multimodal](https://github.com/Pais28/Tugas-Besar-Multimodal)
