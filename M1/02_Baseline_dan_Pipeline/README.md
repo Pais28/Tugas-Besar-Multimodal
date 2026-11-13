@@ -255,3 +255,7 @@ python -m pip install -r requirements.txt jupyterlab ipykernel
 ## 9. Reproducibility
 
 Notebook menggunakan `SEED = 42`, revision model yang dipatok, dan mencatat konfigurasi eksekusi pada `run_metadata.json`. Perbedaan kecil dapat terjadi jika versi Python, PyTorch, hardware, atau isi dataset berbeda.
+
+## 10. Link Github
+
+https://github.com/Pais28/Tugas-Besar-Multimodal
