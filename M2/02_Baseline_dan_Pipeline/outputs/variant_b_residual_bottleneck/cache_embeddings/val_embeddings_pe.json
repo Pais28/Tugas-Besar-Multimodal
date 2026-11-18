@@ -1,0 +1,12 @@
+{
+  "prompt_ensemble": true,
+  "templates": [
+    "{caption}",
+    "Gambar ini menunjukkan {caption}",
+    "Foto dari {caption}",
+    "Ini adalah {caption}",
+    "Pemandangan {caption}"
+  ],
+  "n_rows": 275,
+  "split": "val"
+}
