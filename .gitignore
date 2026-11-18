@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version.local
+
+# Tool caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter checkpoints & runtime files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.jupyter/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE temporary files
+.idea/
+*.swp
+*.swo
+*~
+
+# Note:
+# - uv.lock is intentionally tracked for cross-platform reproducibility.
+# - Program outputs (outputs/, checkpoints/, cache_embeddings/, *.pt, *.npz, *.csv, *.png, etc.)
+#   are intentionally NOT excluded.
