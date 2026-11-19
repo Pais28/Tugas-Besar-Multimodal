@@ -31,17 +31,19 @@ Dokumen ini menjelaskan alur eksekusi end-to-end pada ketiga notebook di [`M2/03
         +---------------------------------------------+
         |                                             |
         v                                             v
-[4A. Reproduksi Baseline 02_*]               [4B. Zero-Leakage CV Tuning]
+[4A. Reproduksi Baseline 02_*]               [4B. Zero-Leakage 3-Stage CV Tuning]
  - Gunakan BASELINE_CONFIG & pe5_baseline     - Input: HANYA train.csv (2,072 baris)
  - Multi-seed [42, 123, 7]                    - Stratified 5-Fold CV berdasar category
- - Early stopping pd val_loss (identik 02)    - Stage 1: Anchor + 32 titik Sobol 6D
- - Simpan artefak baseline standar            - Stage 2: Local fine grid refinement
+ - Early stopping pd val_loss (identik 02)    - Metric-aligned early stopping (val_fold)
+ - Simpan artefak baseline standar            - Stage 1: Anchor + 32 titik Sobol 6D
+                                              - Stage 2: 12 iterasi GP-EI Bayesian Opt
+                                              - Stage 3: Local fine grid refinement
                                               - Seleksi: CV Mean ID R@1 (tie: mAP@10)
                                                       |
                                                       v
                                              [5. Final Refit (Protokol A)]
                                               - Latih pada 100% train.csv selama
-                                                round(cv_mean_best_epoch), 3 seed
+                                                cv_median_best_epoch, 3 seed
                                               - val.csv TIDAK disentuh saat training
                                                       |
                                                       v
@@ -77,7 +79,7 @@ Dataset mahasiswa hanya menyediakan `train.csv` (2,072 baris) dan `val.csv` (275
 1. **Split Disjoint**: Sel 4 memverifikasi `image_id` dan `file` antara `train_df` dan `val_df` tidak beririsan.
 2. **Tuning 100% di `train.csv`**: Fungsi `evaluate_config_cv` hanya menerima irisan indeks dari `CV_FOLDS` (`train.csv`). Setiap fold melatih pada ~1,658 baris dan memvalidasi pada ~414 baris.
 3. **Stratifikasi Aman (`make_stratified_folds`)**: Di `train.csv`, kategori `alat musik` hanya berjumlah 4 sampel (`< 5`). Untuk mencegah `UserWarning` atau pembagian tidak seimbang pada `StratifiedKFold(n_splits=5)`, kategori dengan anggota `< n_splits` digabung sementara ke label stratum `_rare_` khusus untuk penentuan fold.
-4. **Protokol A (Zero-Leakage Final Refit)**: Setelah `best_tuned_config` dan rata-rata epoch optimal (`cv_mean_best_epoch`) diperoleh dari CV, model final dilatih pada 100% `train.csv` tepat selama `round(cv_mean_best_epoch)` tanpa menggunakan `val.csv` untuk *early stopping*.
+4. **Protokol A (Zero-Leakage Final Refit)**: Setelah `best_tuned_config` dan median epoch optimal (`cv_median_best_epoch`) diperoleh dari CV, model final dilatih pada 100% `train.csv` tepat selama `cv_median_best_epoch` tanpa menggunakan `val.csv` untuk *early stopping*.
 
 ---
 

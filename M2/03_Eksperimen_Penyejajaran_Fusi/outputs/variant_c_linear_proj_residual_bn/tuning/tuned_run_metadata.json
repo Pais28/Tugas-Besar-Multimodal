@@ -1,6 +1,6 @@
 {
   "variant": "variant_c_linear_proj_residual_bn",
-  "created_at_jakarta": "2026-11-19T06:21:10.481714+07:00",
+  "created_at_jakarta": "2026-11-19T08:49:13.803359+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -14,12 +14,12 @@
   "trainable_params": 328769,
   "best_config": {
     "prompt_mode": "pe5_baseline",
-    "learning_rate": 0.00017,
-    "weight_decay": 0.0001,
-    "temperature": 0.03,
+    "learning_rate": 0.000214,
+    "weight_decay": 0.001,
+    "temperature": 0.016,
     "batch_size": 64,
-    "warmup_epochs": 0,
-    "epochs": 29,
+    "warmup_epochs": 5,
+    "epochs": 23,
     "eta_min_ratio": 0.05,
     "grad_clip_norm": 1.0,
     "grad_accum_steps": 1
@@ -27,15 +27,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 1.9502248764038086
+      "total_time_sec": 1.5675320625305176
     },
     {
       "seed": 123,
-      "total_time_sec": 1.9607858657836914
+      "total_time_sec": 1.5951290130615234
     },
     {
       "seed": 7,
-      "total_time_sec": 2.0297176837921143
+      "total_time_sec": 1.5858409404754639
     }
   ],
   "evaluation": {

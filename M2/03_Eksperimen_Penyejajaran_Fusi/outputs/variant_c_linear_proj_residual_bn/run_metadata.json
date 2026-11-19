@@ -1,6 +1,6 @@
 {
   "variant": "variant_c_linear_proj_residual_bn",
-  "created_at_jakarta": "2026-11-19T06:12:42.006277+07:00",
+  "created_at_jakarta": "2026-11-19T08:17:59.366760+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -35,15 +35,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 2.203791618347168
+      "total_time_sec": 2.0814788341522217
     },
     {
       "seed": 123,
-      "total_time_sec": 2.179022789001465
+      "total_time_sec": 2.274273633956909
     },
     {
       "seed": 7,
-      "total_time_sec": 2.0350661277770996
+      "total_time_sec": 2.125657796859741
     }
   ],
   "evaluation": {

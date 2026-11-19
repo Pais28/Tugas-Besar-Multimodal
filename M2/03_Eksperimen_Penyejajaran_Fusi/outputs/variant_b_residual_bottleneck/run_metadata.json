@@ -1,6 +1,6 @@
 {
   "variant": "variant_b_residual_bottleneck",
-  "created_at_jakarta": "2026-11-19T06:05:29.514695+07:00",
+  "created_at_jakarta": "2026-11-19T07:52:48.223045+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -34,15 +34,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 1.3891286849975586
+      "total_time_sec": 1.495574951171875
     },
     {
       "seed": 123,
-      "total_time_sec": 1.5441241264343262
+      "total_time_sec": 1.6087117195129395
     },
     {
       "seed": 7,
-      "total_time_sec": 1.3882203102111816
+      "total_time_sec": 1.537106990814209
     }
   ],
   "evaluation": {

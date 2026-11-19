@@ -1,6 +1,6 @@
 {
   "variant": "variant_b_residual_bottleneck",
-  "created_at_jakarta": "2026-11-19T06:11:03.173006+07:00",
+  "created_at_jakarta": "2026-11-19T08:17:27.616824+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -14,12 +14,12 @@
   "trainable_params": 66113,
   "best_config": {
     "prompt_mode": "pe_cultural",
-    "learning_rate": 0.00091,
-    "weight_decay": 0.0003,
-    "temperature": 0.025,
+    "learning_rate": 0.000746,
+    "weight_decay": 0.003,
+    "temperature": 0.03,
     "batch_size": 256,
-    "warmup_epochs": 5,
-    "epochs": 33,
+    "warmup_epochs": 0,
+    "epochs": 45,
     "eta_min_ratio": 0.05,
     "grad_clip_norm": 1.0,
     "grad_accum_steps": 1
@@ -27,15 +27,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 0.6288120746612549
+      "total_time_sec": 0.8773903846740723
     },
     {
       "seed": 123,
-      "total_time_sec": 0.6428995132446289
+      "total_time_sec": 0.9359116554260254
     },
     {
       "seed": 7,
-      "total_time_sec": 0.6588494777679443
+      "total_time_sec": 0.8988025188446045
     }
   ],
   "evaluation": {

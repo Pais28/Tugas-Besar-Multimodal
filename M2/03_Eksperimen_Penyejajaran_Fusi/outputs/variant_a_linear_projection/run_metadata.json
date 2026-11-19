@@ -1,6 +1,6 @@
 {
   "variant": "variant_a_linear_projection",
-  "created_at_jakarta": "2026-11-19T05:57:49.705815+07:00",
+  "created_at_jakarta": "2026-11-19T07:27:16.567063+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -28,15 +28,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 0.9165709018707275
+      "total_time_sec": 0.7844507694244385
     },
     {
       "seed": 123,
-      "total_time_sec": 0.781503438949585
+      "total_time_sec": 0.861724853515625
     },
     {
       "seed": 7,
-      "total_time_sec": 0.7622621059417725
+      "total_time_sec": 0.8055379390716553
     }
   ],
   "evaluation": {

@@ -1,6 +1,6 @@
 {
   "variant": "variant_a_linear_projection",
-  "created_at_jakarta": "2026-11-19T06:03:51.513682+07:00",
+  "created_at_jakarta": "2026-11-19T07:52:10.379280+07:00",
   "device": "cpu",
   "seeds": [
     42,
@@ -13,13 +13,13 @@
   },
   "trainable_params": 262656,
   "best_config": {
-    "prompt_mode": "pe5_baseline",
-    "learning_rate": 0.000255,
-    "weight_decay": 0.0001,
-    "temperature": 0.03,
-    "batch_size": 64,
-    "warmup_epochs": 0,
-    "epochs": 29,
+    "prompt_mode": "none",
+    "learning_rate": 0.000254,
+    "weight_decay": 0.0,
+    "temperature": 0.016,
+    "batch_size": 128,
+    "warmup_epochs": 5,
+    "epochs": 50,
     "eta_min_ratio": 0.05,
     "grad_clip_norm": 1.0,
     "grad_accum_steps": 1
@@ -27,15 +27,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 1.07527756690979
+      "total_time_sec": 1.3498938083648682
     },
     {
       "seed": 123,
-      "total_time_sec": 1.105945110321045
+      "total_time_sec": 1.3515875339508057
     },
     {
       "seed": 7,
-      "total_time_sec": 1.0563066005706787
+      "total_time_sec": 1.3227849006652832
     }
   ],
   "evaluation": {
