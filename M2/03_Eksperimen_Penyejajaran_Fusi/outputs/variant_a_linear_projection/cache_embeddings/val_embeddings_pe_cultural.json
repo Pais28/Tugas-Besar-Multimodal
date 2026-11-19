@@ -1,0 +1,25 @@
+{
+  "split": "val",
+  "csv_sha256": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe",
+  "n_rows": 275,
+  "mode": "pe_cultural",
+  "prompt_spec": {
+    "templates": [
+      "{caption}",
+      "Foto {caption}",
+      "Gambar {caption}",
+      "{caption}, budaya Indonesia"
+    ],
+    "weights": [
+      0.4,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "conditional": true
+  },
+  "model_image_en": "sentence-transformers/clip-ViT-B-32",
+  "revision_image_en": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+  "model_text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+  "revision_text_id": "58edf8cada9e398793dca955574a48cbb7f18be2"
+}

@@ -1,0 +1,57 @@
+{
+  "variant": "variant_b_residual_bottleneck",
+  "created_at_jakarta": "2026-11-19T07:52:48.223045+07:00",
+  "device": "cpu",
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "config": {
+    "bottleneck_dim": 64,
+    "alpha_init": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 50,
+    "batch_size": 256,
+    "temperature": 0.07,
+    "early_stop_patience": 10,
+    "prompt_ensemble": true,
+    "n_templates": 5
+  },
+  "frozen_encoders": {
+    "image": "sentence-transformers/clip-ViT-B-32",
+    "image_revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+    "text_id_revision": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "trainable_params": 66113,
+  "final_alphas": [
+    0.5571245551109314,
+    0.5576364994049072,
+    0.5576565861701965
+  ],
+  "timing": [
+    {
+      "seed": 42,
+      "total_time_sec": 1.495574951171875
+    },
+    {
+      "seed": 123,
+      "total_time_sec": 1.6087117195129395
+    },
+    {
+      "seed": 7,
+      "total_time_sec": 1.537106990814209
+    }
+  ],
+  "evaluation": {
+    "split": "val",
+    "recall_ks": [
+      1,
+      5,
+      10
+    ],
+    "map_k": 10
+  }
+}

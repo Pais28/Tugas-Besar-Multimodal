@@ -1,0 +1,15 @@
+{
+  "split": "train",
+  "csv_sha256": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+  "n_rows": 2072,
+  "mode": "none",
+  "prompt_spec": {
+    "templates": null,
+    "weights": null,
+    "conditional": false
+  },
+  "model_image_en": "sentence-transformers/clip-ViT-B-32",
+  "revision_image_en": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+  "model_text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+  "revision_text_id": "58edf8cada9e398793dca955574a48cbb7f18be2"
+}

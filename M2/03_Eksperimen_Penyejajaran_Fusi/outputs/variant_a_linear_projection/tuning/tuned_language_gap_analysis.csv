@@ -1,0 +1,9 @@
+variant,direction,R@1_ID,R@1_EN,gap_pp
+Baseline M1 (No PE),image_to_text,0.214545,0.443636,22.909
+Baseline M1 (No PE),text_to_image,0.196364,0.378182,18.182
+Baseline M1 (PE5),image_to_text,0.214545,0.443636,22.909
+Baseline M1 (PE5),text_to_image,0.189091,0.378182,18.909
+Untuned (02 config),image_to_text,0.334545,0.443636,10.909
+Untuned (02 config),text_to_image,0.281212,0.378182,9.697
+Tuned (none),image_to_text,0.312727,0.443636,13.091
+Tuned (none),text_to_image,0.328485,0.378182,4.97

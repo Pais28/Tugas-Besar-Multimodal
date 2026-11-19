@@ -1,0 +1,51 @@
+{
+  "variant": "variant_a_linear_projection",
+  "created_at_jakarta": "2026-11-19T07:27:16.567063+07:00",
+  "device": "cpu",
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "config": {
+    "embed_dim": 512,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 50,
+    "batch_size": 256,
+    "temperature": 0.07,
+    "early_stop_patience": 10,
+    "prompt_ensemble": true,
+    "n_templates": 5
+  },
+  "frozen_encoders": {
+    "image": "sentence-transformers/clip-ViT-B-32",
+    "image_revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+    "text_id_revision": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "trainable_params": 262656,
+  "timing": [
+    {
+      "seed": 42,
+      "total_time_sec": 0.7844507694244385
+    },
+    {
+      "seed": 123,
+      "total_time_sec": 0.861724853515625
+    },
+    {
+      "seed": 7,
+      "total_time_sec": 0.8055379390716553
+    }
+  ],
+  "evaluation": {
+    "split": "val",
+    "recall_ks": [
+      1,
+      5,
+      10
+    ],
+    "map_k": 10
+  }
+}

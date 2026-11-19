@@ -1,0 +1,29 @@
+{
+  "variant": "variant_a_linear_projection",
+  "expected_trainable_params": 262656,
+  "tuning_method": "3-Stage Hybrid: Sobol 6D + GP-EI Bayesian Optimization + Local Fine Grid",
+  "cv_early_stopping": "metric-aligned (0.5*mean_id_R@1 + 0.5*mean_id_mAP@10 on val_fold)",
+  "cv_folds": 5,
+  "n_trials": 60,
+  "total_tuning_time_sec": 1488.809,
+  "selection_criterion": "mean_id_R@1 (tie-breaker: mean_id_mAP@10) strictly on train.csv CV",
+  "best_config": {
+    "prompt_mode": "none",
+    "learning_rate": 0.000254,
+    "weight_decay": 0.0,
+    "temperature": 0.016,
+    "batch_size": 128,
+    "warmup_epochs": 5,
+    "epochs": 50,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0,
+    "grad_accum_steps": 1
+  },
+  "best_cv_summary": {
+    "cv_mean_id_R@1": 0.26568942436412313,
+    "cv_std_id_R@1": 0.026803664977646035,
+    "cv_mean_id_mAP@10": 0.3685319624483672,
+    "cv_mean_best_epoch": 43.2,
+    "cv_median_best_epoch": 50
+  }
+}
