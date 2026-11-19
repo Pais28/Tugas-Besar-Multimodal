@@ -1,22 +1,28 @@
 {
   "variant": "variant_a_linear_projection",
-  "created_at_jakarta": "2026-11-18T19:27:16.080870+07:00",
+  "config_source": "M2/03_Eksperimen_Penyejajaran_Fusi (best 5-Fold CV config)",
+  "created_at_jakarta": "2026-11-20T02:16:54.713529+07:00",
   "device": "cpu",
   "seeds": [
     42,
     123,
     7
   ],
+  "split_sha256": {
+    "train": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+    "val": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe"
+  },
   "config": {
     "embed_dim": 512,
-    "learning_rate": 0.001,
-    "weight_decay": 0.0001,
+    "prompt_mode": "none",
+    "learning_rate": 0.000254,
+    "weight_decay": 0.0,
     "epochs": 50,
-    "batch_size": 256,
-    "temperature": 0.07,
-    "early_stop_patience": 10,
-    "prompt_ensemble": true,
-    "n_templates": 5
+    "batch_size": 128,
+    "temperature": 0.016,
+    "warmup_epochs": 5,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0
   },
   "frozen_encoders": {
     "image": "sentence-transformers/clip-ViT-B-32",
@@ -28,15 +34,15 @@
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 0.5114967823028564
+      "total_time_sec": 1.6233606338500977
     },
     {
       "seed": 123,
-      "total_time_sec": 0.4496309757232666
+      "total_time_sec": 1.5783085823059082
     },
     {
       "seed": 7,
-      "total_time_sec": 0.38617515563964844
+      "total_time_sec": 1.6738340854644775
     }
   ],
   "evaluation": {

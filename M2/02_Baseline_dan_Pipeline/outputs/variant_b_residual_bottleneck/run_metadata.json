@@ -1,23 +1,29 @@
 {
   "variant": "variant_b_residual_bottleneck",
-  "created_at_jakarta": "2026-11-18T19:40:02.563163+07:00",
+  "config_source": "M2/03_Eksperimen_Penyejajaran_Fusi (best 5-Fold CV config)",
+  "created_at_jakarta": "2026-11-20T02:17:08.508716+07:00",
   "device": "cpu",
   "seeds": [
     42,
     123,
     7
   ],
+  "split_sha256": {
+    "train": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+    "val": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe"
+  },
   "config": {
     "bottleneck_dim": 64,
     "alpha_init": 0.5,
-    "learning_rate": 0.001,
-    "weight_decay": 0.0001,
-    "epochs": 50,
+    "prompt_mode": "pe_cultural",
+    "learning_rate": 0.000746,
+    "weight_decay": 0.003,
+    "epochs": 45,
     "batch_size": 256,
-    "temperature": 0.07,
-    "early_stop_patience": 10,
-    "prompt_ensemble": true,
-    "n_templates": 5
+    "temperature": 0.03,
+    "warmup_epochs": 0,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0
   },
   "frozen_encoders": {
     "image": "sentence-transformers/clip-ViT-B-32",
@@ -27,22 +33,22 @@
   },
   "trainable_params": 66113,
   "final_alphas": [
-    0.5571317076683044,
-    0.557628333568573,
-    0.557649552822113
+    0.5385321378707886,
+    0.5384315848350525,
+    0.5386726260185242
   ],
   "timing": [
     {
       "seed": 42,
-      "total_time_sec": 0.7353081703186035
+      "total_time_sec": 1.5556938648223877
     },
     {
       "seed": 123,
-      "total_time_sec": 0.6174511909484863
+      "total_time_sec": 1.2244293689727783
     },
     {
       "seed": 7,
-      "total_time_sec": 0.619481086730957
+      "total_time_sec": 1.262244462966919
     }
   ],
   "evaluation": {

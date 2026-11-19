@@ -1,0 +1,5 @@
+variant,direction,R@1_ID,R@1_EN,gap_pp
+Baseline M1 (pe_cultural),image_to_text,0.207273,0.443636,23.636
+Baseline M1 (pe_cultural),text_to_image,0.203636,0.378182,17.455
+B: Residual BN,image_to_text,0.289697,0.443636,15.394
+B: Residual BN,text_to_image,0.277576,0.378182,10.061
