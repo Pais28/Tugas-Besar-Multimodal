@@ -1,0 +1,9 @@
+variant,direction,R@1_ID,R@1_EN,gap_pp
+Baseline M1,image_to_text,0.214545,0.443636,22.909
+Baseline M1,text_to_image,0.189091,0.378182,18.909
+A: Linear Proj,image_to_text,0.334545,0.443636,10.909
+A: Linear Proj,text_to_image,0.281212,0.378182,9.697
+B: Residual BN,image_to_text,0.310303,0.443636,13.333
+B: Residual BN,text_to_image,0.259394,0.378182,11.879
+C: Linear+BN,image_to_text,0.272727,0.443636,17.091
+C: Linear+BN,text_to_image,0.253333,0.378182,12.485

@@ -1,0 +1,26 @@
+{
+  "variant": "variant_a_linear_projection",
+  "expected_trainable_params": 262656,
+  "cv_folds": 5,
+  "n_trials": 51,
+  "total_tuning_time_sec": 357.67,
+  "selection_criterion": "mean_id_R@1 (tie-breaker: mean_id_mAP@10) strictly on train.csv CV",
+  "best_config": {
+    "prompt_mode": "pe5_baseline",
+    "learning_rate": 0.000255,
+    "weight_decay": 0.0001,
+    "temperature": 0.03,
+    "batch_size": 64,
+    "warmup_epochs": 0,
+    "epochs": 29,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0,
+    "grad_accum_steps": 1
+  },
+  "best_cv_summary": {
+    "cv_mean_id_R@1": 0.25699319015191197,
+    "cv_std_id_R@1": 0.014872793210005003,
+    "cv_mean_id_mAP@10": 0.3690766777715878,
+    "cv_mean_best_epoch": 28.6
+  }
+}

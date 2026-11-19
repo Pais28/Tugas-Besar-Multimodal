@@ -1,0 +1,5 @@
+variant,direction,R@1_ID,R@1_EN,gap_pp
+Baseline M1,image_to_text,0.214545,0.443636,22.909
+Baseline M1,text_to_image,0.189091,0.378182,18.909
+A: Linear Proj (Untuned),image_to_text,0.334545,0.443636,10.909
+A: Linear Proj (Untuned),text_to_image,0.281212,0.378182,9.697

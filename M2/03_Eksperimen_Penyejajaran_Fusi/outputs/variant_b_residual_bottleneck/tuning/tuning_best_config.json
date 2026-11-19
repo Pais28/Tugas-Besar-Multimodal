@@ -1,0 +1,26 @@
+{
+  "variant": "variant_b_residual_bottleneck",
+  "expected_trainable_params": 66113,
+  "cv_folds": 5,
+  "n_trials": 51,
+  "total_tuning_time_sec": 330.389,
+  "selection_criterion": "mean_id_R@1 (tie-breaker: mean_id_mAP@10) strictly on train.csv CV",
+  "best_config": {
+    "prompt_mode": "pe_cultural",
+    "learning_rate": 0.00091,
+    "weight_decay": 0.0003,
+    "temperature": 0.025,
+    "batch_size": 256,
+    "warmup_epochs": 5,
+    "epochs": 33,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0,
+    "grad_accum_steps": 1
+  },
+  "best_cv_summary": {
+    "cv_mean_id_R@1": 0.23358360980152493,
+    "cv_std_id_R@1": 0.02564953159605615,
+    "cv_mean_id_mAP@10": 0.34050558502701855,
+    "cv_mean_best_epoch": 32.6
+  }
+}

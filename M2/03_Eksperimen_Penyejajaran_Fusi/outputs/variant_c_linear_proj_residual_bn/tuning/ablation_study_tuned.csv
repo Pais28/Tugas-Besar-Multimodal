@@ -1,0 +1,33 @@
+variant,direction,Recall@1_mean,Recall@1_std,Recall@5_mean,Recall@10_mean,mAP@10_mean,mAP@10_std
+Baseline M1 (No PE),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+Baseline M1 (No PE),image_to_text_id,0.214545,0.0,0.378182,0.505455,0.293206,0.0
+Baseline M1 (No PE),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+Baseline M1 (No PE),text_id_to_image,0.196364,0.0,0.414545,0.501818,0.283051,0.0
+Baseline M1 (PE5),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+Baseline M1 (PE5),image_to_text_id,0.214545,0.0,0.407273,0.509091,0.299599,0.0
+Baseline M1 (PE5),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+Baseline M1 (PE5),text_id_to_image,0.189091,0.0,0.407273,0.512727,0.280857,0.0
+A: Linear (Untuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+A: Linear (Untuned),image_to_text_id,0.334545,0.003636,0.613333,0.721212,0.455181,0.00226
+A: Linear (Untuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+A: Linear (Untuned),text_id_to_image,0.281212,0.004199,0.592727,0.710303,0.417502,0.002578
+A: Linear (Tuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+A: Linear (Tuned),image_to_text_id,0.311515,0.008398,0.630303,0.724848,0.441141,0.003988
+A: Linear (Tuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+A: Linear (Tuned),text_id_to_image,0.327273,0.0,0.620606,0.713939,0.447591,0.001466
+B: ResBN (Untuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+B: ResBN (Untuned),image_to_text_id,0.310303,0.002099,0.580606,0.70303,0.42395,0.002577
+B: ResBN (Untuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+B: ResBN (Untuned),text_id_to_image,0.259394,0.00757,0.549091,0.671515,0.379418,0.007596
+B: ResBN (Tuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+B: ResBN (Tuned),image_to_text_id,0.288485,0.002099,0.595152,0.710303,0.415051,0.003932
+B: ResBN (Tuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+B: ResBN (Tuned),text_id_to_image,0.275152,0.011109,0.57697,0.718788,0.40538,0.006875
+C: Combined (Untuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+C: Combined (Untuned),image_to_text_id,0.272727,0.003636,0.54303,0.660606,0.386126,0.001783
+C: Combined (Untuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+C: Combined (Untuned),text_id_to_image,0.253333,0.005555,0.513939,0.669091,0.366986,0.002904
+C: Combined (Tuned),image_to_text_en,0.443636,0.0,0.712727,0.832727,0.557912,0.0
+C: Combined (Tuned),image_to_text_id,0.312727,0.012597,0.61697,0.733333,0.443487,0.007716
+C: Combined (Tuned),text_en_to_image,0.378182,0.0,0.676364,0.770909,0.505645,0.0
+C: Combined (Tuned),text_id_to_image,0.312727,0.003636,0.6,0.732121,0.432868,0.000654

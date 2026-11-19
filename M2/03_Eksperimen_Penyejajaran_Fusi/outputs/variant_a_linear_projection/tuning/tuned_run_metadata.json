@@ -1,0 +1,50 @@
+{
+  "variant": "variant_a_linear_projection",
+  "created_at_jakarta": "2026-11-19T06:03:51.513682+07:00",
+  "device": "cpu",
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "split_sha256": {
+    "train": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+    "val": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe"
+  },
+  "trainable_params": 262656,
+  "best_config": {
+    "prompt_mode": "pe5_baseline",
+    "learning_rate": 0.000255,
+    "weight_decay": 0.0001,
+    "temperature": 0.03,
+    "batch_size": 64,
+    "warmup_epochs": 0,
+    "epochs": 29,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0,
+    "grad_accum_steps": 1
+  },
+  "timing": [
+    {
+      "seed": 42,
+      "total_time_sec": 1.07527756690979
+    },
+    {
+      "seed": 123,
+      "total_time_sec": 1.105945110321045
+    },
+    {
+      "seed": 7,
+      "total_time_sec": 1.0563066005706787
+    }
+  ],
+  "evaluation": {
+    "split": "val",
+    "recall_ks": [
+      1,
+      5,
+      10
+    ],
+    "map_k": 10
+  }
+}

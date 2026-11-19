@@ -1,0 +1,26 @@
+{
+  "variant": "variant_c_linear_proj_residual_bn",
+  "expected_trainable_params": 328769,
+  "cv_folds": 5,
+  "n_trials": 51,
+  "total_tuning_time_sec": 500.817,
+  "selection_criterion": "mean_id_R@1 (tie-breaker: mean_id_mAP@10) strictly on train.csv CV",
+  "best_config": {
+    "prompt_mode": "pe5_baseline",
+    "learning_rate": 0.00017,
+    "weight_decay": 0.0001,
+    "temperature": 0.03,
+    "batch_size": 64,
+    "warmup_epochs": 0,
+    "epochs": 29,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0,
+    "grad_accum_steps": 1
+  },
+  "best_cv_summary": {
+    "cv_mean_id_R@1": 0.2557877888365054,
+    "cv_std_id_R@1": 0.016632576464134925,
+    "cv_mean_id_mAP@10": 0.3674407875347722,
+    "cv_mean_best_epoch": 28.6
+  }
+}
