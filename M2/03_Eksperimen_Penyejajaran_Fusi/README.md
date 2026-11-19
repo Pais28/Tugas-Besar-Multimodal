@@ -4,12 +4,29 @@ Folder ini berisi eksperimen penyelarasan ruang embedding teks Bahasa Indonesia 
 
 ---
 
-## 1. Ruang Lingkup Eksperimen
+## 1. Struktur Direktori & Ruang Lingkup Eksperimen
+
+```text
+M2/03_Eksperimen_Penyejajaran_Fusi/
+├── README.md                          # Ringkasan hasil, analisis, dan indeks artefak
+├── TUNE_EXPERIMENT/
+│   ├── variant_a_linear_projection.ipynb
+│   ├── variant_b_residual_bottleneck.ipynb
+│   ├── variant_c_linear_proj_residual_bn.ipynb
+│   └── outputs/                       # Artefak hasil eksperimen baseline & tuning
+└── DOCS/
+    ├── DRAW.IO/
+    │   └── Multimodal.drawio          # Diagram arsitektur & pipeline (12 halaman)
+    └── explaination/
+        ├── 00_alur_pipeline.md
+        ├── 01_arsitektur_dan_formula.md
+        └── 02_metodologi_tuning_dan_analisis.md
+```
 
 1. **Tiga Varian Arsitektur Adapter (Encoder M1 Dibekukan, Arsitektur Tidak Diubah)**
-   - [`variant_a_linear_projection.ipynb`](./variant_a_linear_projection.ipynb) — **Varian A (`LinearProjectionHead`)**: `Linear(512, 512, bias=True) + L2Norm` (**262,656** parameter dilatih).
-   - [`variant_b_residual_bottleneck.ipynb`](./variant_b_residual_bottleneck.ipynb) — **Varian B (`ResidualBottleneckAdapter`)**: `Down(512->64) -> GELU -> Up(64->512)` dengan gating `alpha = sigmoid(alpha_logit)` (`bottleneck_dim=64`, `alpha_init=0.5`) + residual `(1 - alpha) * x` + `L2Norm` (**66,113** parameter dilatih).
-   - [`variant_c_linear_proj_residual_bn.ipynb`](./variant_c_linear_proj_residual_bn.ipynb) — **Varian C (`CombinedAdapter`)**: `LinearProjectionHead -> ResidualBottleneckAdapter` (**328,769** parameter dilatih).
+   - [`TUNE_EXPERIMENT/variant_a_linear_projection.ipynb`](./TUNE_EXPERIMENT/variant_a_linear_projection.ipynb) — **Varian A (`LinearProjectionHead`)**: `Linear(512, 512, bias=True) + L2Norm` (**262,656** parameter dilatih).
+   - [`TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb`](./TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb) — **Varian B (`ResidualBottleneckAdapter`)**: `Down(512->64) -> GELU -> Up(64->512)` dengan gating `alpha = sigmoid(alpha_logit)` (`bottleneck_dim=64`, `alpha_init=0.5`) + residual `(1 - alpha) * x` + `L2Norm` (**66,113** parameter dilatih).
+   - [`TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb`](./TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb) — **Varian C (`CombinedAdapter`)**: `LinearProjectionHead -> ResidualBottleneckAdapter` (**328,769** parameter dilatih).
 
 2. **Protokol Eksperimen & Validasi Data**
    - Seluruh varian dievaluasi menggunakan konfigurasi baseline [`02_Baseline_dan_Pipeline`](../02_Baseline_dan_Pipeline) sekaligus konfigurasi hasil tuning pada tiga seed (`[42, 123, 7]`).
@@ -19,12 +36,26 @@ Folder ini berisi eksperimen penyelarasan ruang embedding teks Bahasa Indonesia 
 
 ---
 
-## 2. Dokumentasi Pendalaman (`explaination/`)
+## 2. Dokumentasi Pendalaman & Diagram (`DOCS/`)
 
-Penjelasan rinci mengenai alur sistem, landasan teori, dan formula matematis tersedia di folder [`explaination/`](./explaination):
-1. [`explaination/00_alur_pipeline.md`](./explaination/00_alur_pipeline.md) — Alur eksperimen end-to-end, validasi cache SHA-256, dan protokol anti-leakage.
-2. [`explaination/01_arsitektur_dan_formula.md`](./explaination/01_arsitektur_dan_formula.md) — Formulasi matematis ketiga varian adapter, weighted/conditional prompt ensemble, Symmetric InfoNCE, dan metrik retrieval.
-3. [`explaination/02_metodologi_tuning_dan_analisis.md`](./explaination/02_metodologi_tuning_dan_analisis.md) — Landasan 3-Stage Hybrid Tuning (Sobol 6D + GP-EI + Local Grid), *metric-aligned early stopping*, korelasi empiris hyperparameter, dan analisis CV vs held-out `val.csv`.
+1. **Dokumentasi Teknis ([`DOCS/explaination/`](./DOCS/explaination/))**
+   - [`DOCS/explaination/00_alur_pipeline.md`](./DOCS/explaination/00_alur_pipeline.md) — Alur eksperimen end-to-end, validasi cache SHA-256, dan protokol anti-leakage.
+   - [`DOCS/explaination/01_arsitektur_dan_formula.md`](./DOCS/explaination/01_arsitektur_dan_formula.md) — Formulasi matematis ketiga varian adapter, weighted/conditional prompt ensemble, Symmetric InfoNCE, dan metrik retrieval.
+   - [`DOCS/explaination/02_metodologi_tuning_dan_analisis.md`](./DOCS/explaination/02_metodologi_tuning_dan_analisis.md) — Landasan 3-Stage Hybrid Tuning (Sobol 6D + GP-EI + Local Grid), *metric-aligned early stopping*, korelasi empiris hyperparameter, dan analisis CV vs held-out `val.csv`.
+
+2. **Diagram Arsitektur & Pipeline ([`DOCS/DRAW.IO/Multimodal.drawio`](./DOCS/DRAW.IO/Multimodal.drawio))**
+   - Halaman 1: `1. Baseline M1` — Alur zero-shot CLIP beku (encoder, L2 normalisasi eksplisit, cosine similarity, ranking, 4 arah).
+   - Halaman 2: `2. Adapter Alignment` — Alur training (`train.csv`) dan evaluasi *held-out* (`val.csv`) dengan adapter teks.
+   - Halaman 3: `3. Prompt Ensemble & Cache` — 3 mode prompt (`none`, `pe5_baseline`, `pe_cultural`), cabang EN & gambar, serta validasi cache `SHA-256`.
+   - Halaman 4: `4. Variant A - Linear Projection` — Dekomposisi operasi `LinearProjectionHead` ($W$, $b$, proyeksi, $L_2$ norm, Symmetric InfoNCE, backprop, AdamW).
+   - Halaman 5: `5. Variant B - Residual Bottleneck` — Dekomposisi `ResidualBottleneckAdapter` (Residual Split, Down/Up Projection, bias $b_1, b_2$, GELU, gating $\alpha$ & $1-\alpha$, $L_2$ norm, training loop).
+   - Halaman 6: `6. Variant C - Combined (LinProj+ResBN)` — Dekomposisi komposisi 2 tahap `LinearProjectionHead` ($+ L_2$ norm) diikuti `ResidualBottleneckAdapter` dan training loop gabungan.
+   - Halaman 7: `7. 3-Stage Tuning Pipeline` — Alur Stratified 5-Fold CV pada `train.csv`, Sobol 6D + GP-EI + Local Grid, *metric-aligned early stopping*, dan Protokol A Refit terhadap `val.csv` *held-out*.
+   - Halaman 8: `8. End-to-End Pipeline` — Ringkasan terpadu seluruh varian dari dataset hingga integrasi `M2/02`.
+   - Halaman 9: `9. Direction - I2T-ID` — Alur detail arah retrieval *Image-to-Text* Bahasa Indonesia ($E (T_{\text{ID}}')^\top$) dan perhitungan $\text{Gap}_{\text{I2T}}$.
+   - Halaman 10: `10. Direction - T2I-ID` — Alur detail arah retrieval *Text-to-Image* Bahasa Indonesia ($T_{\text{ID}}' E^\top$) dan perhitungan $\text{Gap}_{\text{T2I}}$.
+   - Halaman 11: `11. Direction - I2T-EN` — Alur detail arah retrieval referensi *Image-to-Text* Bahasa Inggris ($E T_{\text{EN}}^\top$, frozen tanpa adapter).
+   - Halaman 12: `12. Direction - T2I-EN` — Alur detail arah retrieval referensi *Text-to-Image* Bahasa Inggris ($T_{\text{EN}} E^\top$, frozen tanpa adapter).
 
 ---
 
@@ -42,12 +73,12 @@ Penjelasan rinci mengenai alur sistem, landasan teori, dan formula matematis ter
 
 | Varian | Setting / Tahap | Prompt Mode | LR | WD | Temp ($\tau$) | Batch | Warmup | Median Epoch | CV Mean ID R@1 | CV Mean ID mAP@10 | Rincian Trial |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Varian A | Anchor (Untuned) | `pe5_baseline` | `1.00e-3` | `1e-4` | `0.070` | `256` | `0` | `20` | `0.2473 +/- 0.0201` | `0.3541` | [`tuning_trials.csv`](./outputs/variant_a_linear_projection/tuning/tuning_trials.csv) |
-| Varian A | **Best CV (#48, S3)** | `none` | `2.54e-4` | `0.0` | `0.016` | `128` | `5` | `50` | **`0.2657 +/- 0.0268`** | **`0.3685`** | [`tuning_best_config.json`](./outputs/variant_a_linear_projection/tuning/tuning_best_config.json) |
-| Varian B | Anchor (Untuned) | `pe5_baseline` | `1.00e-3` | `1e-4` | `0.070` | `256` | `0` | `46` | `0.2191 +/- 0.0184` | `0.3231` | [`tuning_trials.csv`](./outputs/variant_b_residual_bottleneck/tuning/tuning_trials.csv) |
-| Varian B | **Best CV (#47, S3)** | `pe_cultural` | `7.46e-4` | `3e-3` | `0.030` | `256` | `0` | `45` | **`0.2440 +/- 0.0223`** | **`0.3452`** | [`tuning_best_config.json`](./outputs/variant_b_residual_bottleneck/tuning/tuning_best_config.json) |
-| Varian C | Anchor (Untuned) | `pe5_baseline` | `1.00e-4` | `1e-4` | `0.070` | `256` | `0` | `77` | `0.2350 +/- 0.0211` | `0.3399` | [`tuning_trials.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/tuning_trials.csv) |
-| Varian C | **Best CV (#46, S3)** | `pe5_baseline` | `2.14e-4` | `1e-3` | `0.016` | `64` | `5` | `23` | **`0.2645 +/- 0.0239`** | **`0.3676`** | [`tuning_best_config.json`](./outputs/variant_c_linear_proj_residual_bn/tuning/tuning_best_config.json) |
+| Varian A | Anchor (Untuned) | `pe5_baseline` | `1.00e-3` | `1e-4` | `0.070` | `256` | `0` | `20` | `0.2473 +/- 0.0201` | `0.3541` | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuning_trials.csv) |
+| Varian A | **Best CV (#48, S3)** | `none` | `2.54e-4` | `0.0` | `0.016` | `128` | `5` | `50` | **`0.2657 +/- 0.0268`** | **`0.3685`** | [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuning_best_config.json) |
+| Varian B | Anchor (Untuned) | `pe5_baseline` | `1.00e-3` | `1e-4` | `0.070` | `256` | `0` | `46` | `0.2191 +/- 0.0184` | `0.3231` | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuning_trials.csv) |
+| Varian B | **Best CV (#47, S3)** | `pe_cultural` | `7.46e-4` | `3e-3` | `0.030` | `256` | `0` | `45` | **`0.2440 +/- 0.0223`** | **`0.3452`** | [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuning_best_config.json) |
+| Varian C | Anchor (Untuned) | `pe5_baseline` | `1.00e-4` | `1e-4` | `0.070` | `256` | `0` | `77` | `0.2350 +/- 0.0211` | `0.3399` | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/tuning_trials.csv) |
+| Varian C | **Best CV (#46, S3)** | `pe5_baseline` | `2.14e-4` | `1e-3` | `0.016` | `64` | `5` | `23` | **`0.2645 +/- 0.0239`** | **`0.3676`** | [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/tuning_best_config.json) |
 
 Pada ketiga varian, setiap tahap optimasi meningkatkan skor maksimum CV secara monoton:
 - **Varian A**: Anchor `0.2473` -> Sobol `0.2618` -> GP-EI `0.2654` -> Local Grid **`0.2657`** (**+1.84 pp**).
@@ -58,7 +89,7 @@ Pada ketiga varian, setiap tahap optimasi meningkatkan skor maksimum CV secara m
 
 ### B. Hasil Evaluasi Held-Out `val.csv` (275 Sampel, Mean +/- Std atas 3 Seed `[42, 123, 7]`)
 
-Sumber data: [`ablation_study_tuned.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/ablation_study_tuned.csv) dan [`language_gap_analysis_tuned.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/language_gap_analysis_tuned.csv).
+Sumber data: [`ablation_study_tuned.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/ablation_study_tuned.csv) dan [`language_gap_analysis_tuned.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/language_gap_analysis_tuned.csv).
 
 #### 1. Arah `image_to_text_id`
 
@@ -124,15 +155,15 @@ Sumber data: [`ablation_study_tuned.csv`](./outputs/variant_c_linear_proj_residu
 
 | Varian | Output Baseline | Output Tuning | Grafik |
 |---|---|---|---|
-| **Varian A** | [`metrics_all_seeds.csv`](./outputs/variant_a_linear_projection/metrics_all_seeds.csv), [`metrics_summary.csv`](./outputs/variant_a_linear_projection/metrics_summary.csv), [`language_gap_analysis.csv`](./outputs/variant_a_linear_projection/language_gap_analysis.csv), [`run_metadata.json`](./outputs/variant_a_linear_projection/run_metadata.json) | [`tuning_trials.csv`](./outputs/variant_a_linear_projection/tuning/tuning_trials.csv), [`tuning_best_config.json`](./outputs/variant_a_linear_projection/tuning/tuning_best_config.json), [`tuned_metrics_all_seeds.csv`](./outputs/variant_a_linear_projection/tuning/tuned_metrics_all_seeds.csv), [`tuned_language_gap_analysis.csv`](./outputs/variant_a_linear_projection/tuning/tuned_language_gap_analysis.csv) | [`loss_curves.png`](./outputs/variant_a_linear_projection/loss_curves.png), [`tuning_analysis.png`](./outputs/variant_a_linear_projection/tuning/tuning_analysis.png) |
-| **Varian B** | [`metrics_all_seeds.csv`](./outputs/variant_b_residual_bottleneck/metrics_all_seeds.csv), [`metrics_summary.csv`](./outputs/variant_b_residual_bottleneck/metrics_summary.csv), [`language_gap_analysis.csv`](./outputs/variant_b_residual_bottleneck/language_gap_analysis.csv), [`run_metadata.json`](./outputs/variant_b_residual_bottleneck/run_metadata.json) | [`tuning_trials.csv`](./outputs/variant_b_residual_bottleneck/tuning/tuning_trials.csv), [`tuning_best_config.json`](./outputs/variant_b_residual_bottleneck/tuning/tuning_best_config.json), [`tuned_metrics_all_seeds.csv`](./outputs/variant_b_residual_bottleneck/tuning/tuned_metrics_all_seeds.csv), [`tuned_language_gap_analysis.csv`](./outputs/variant_b_residual_bottleneck/tuning/tuned_language_gap_analysis.csv) | [`training_dynamics.png`](./outputs/variant_b_residual_bottleneck/training_dynamics.png), [`tuning_analysis.png`](./outputs/variant_b_residual_bottleneck/tuning/tuning_analysis.png) |
-| **Varian C** | [`metrics_all_seeds.csv`](./outputs/variant_c_linear_proj_residual_bn/metrics_all_seeds.csv), [`ablation_study.csv`](./outputs/variant_c_linear_proj_residual_bn/ablation_study.csv), [`language_gap_analysis.csv`](./outputs/variant_c_linear_proj_residual_bn/language_gap_analysis.csv), [`run_metadata.json`](./outputs/variant_c_linear_proj_residual_bn/run_metadata.json) | [`tuning_trials.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/tuning_trials.csv), [`ablation_study_tuned.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/ablation_study_tuned.csv), [`language_gap_analysis_tuned.csv`](./outputs/variant_c_linear_proj_residual_bn/tuning/language_gap_analysis_tuned.csv), [`tuning_best_config.json`](./outputs/variant_c_linear_proj_residual_bn/tuning/tuning_best_config.json) | [`ablation_recall1_barchart.png`](./outputs/variant_c_linear_proj_residual_bn/ablation_recall1_barchart.png), [`tuning_analysis.png`](./outputs/variant_c_linear_proj_residual_bn/tuning/tuning_analysis.png), [`ablation_tuned_comparison.png`](./outputs/variant_c_linear_proj_residual_bn/tuning/ablation_tuned_comparison.png) |
+| **Varian A** | [`metrics_all_seeds.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/metrics_all_seeds.csv), [`metrics_summary.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/metrics_summary.csv), [`language_gap_analysis.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/language_gap_analysis.csv), [`run_metadata.json`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/run_metadata.json) | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuning_trials.csv), [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuning_best_config.json), [`tuned_metrics_all_seeds.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuned_metrics_all_seeds.csv), [`tuned_language_gap_analysis.csv`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuned_language_gap_analysis.csv) | [`loss_curves.png`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/loss_curves.png), [`tuning_analysis.png`](./TUNE_EXPERIMENT/outputs/variant_a_linear_projection/tuning/tuning_analysis.png) |
+| **Varian B** | [`metrics_all_seeds.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/metrics_all_seeds.csv), [`metrics_summary.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/metrics_summary.csv), [`language_gap_analysis.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/language_gap_analysis.csv), [`run_metadata.json`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/run_metadata.json) | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuning_trials.csv), [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuning_best_config.json), [`tuned_metrics_all_seeds.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuned_metrics_all_seeds.csv), [`tuned_language_gap_analysis.csv`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuned_language_gap_analysis.csv) | [`training_dynamics.png`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/training_dynamics.png), [`tuning_analysis.png`](./TUNE_EXPERIMENT/outputs/variant_b_residual_bottleneck/tuning/tuning_analysis.png) |
+| **Varian C** | [`metrics_all_seeds.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/metrics_all_seeds.csv), [`ablation_study.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/ablation_study.csv), [`language_gap_analysis.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/language_gap_analysis.csv), [`run_metadata.json`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/run_metadata.json) | [`tuning_trials.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/tuning_trials.csv), [`ablation_study_tuned.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/ablation_study_tuned.csv), [`language_gap_analysis_tuned.csv`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/language_gap_analysis_tuned.csv), [`tuning_best_config.json`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/tuning_best_config.json) | [`ablation_recall1_barchart.png`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/ablation_recall1_barchart.png), [`tuning_analysis.png`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/tuning_analysis.png), [`ablation_tuned_comparison.png`](./TUNE_EXPERIMENT/outputs/variant_c_linear_proj_residual_bn/tuning/ablation_tuned_comparison.png) |
 
 Eksekusi berurutan dari root repository (**A -> B -> C**, karena Varian C mengagregasi output A dan B):
 
 ```bash
 uv sync
-uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/variant_a_linear_projection.ipynb
-uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/variant_b_residual_bottleneck.ipynb
-uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/variant_c_linear_proj_residual_bn.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_a_linear_projection.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb
 ```

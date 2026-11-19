@@ -1,6 +1,6 @@
 # Metodologi Tuning Non-Arsitektural dan Analisis Empiris
 
-Dokumen ini menjelaskan dasar ilmiah metode tuning 3 tahap (*Sobol 6D + Bayesian Optimization GP-EI + Local Fine Grid*), *metric-aligned early stopping*, dan analisis atas 182 trial CV (`60 + 61 + 61`) di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../).
+Dokumen ini menjelaskan dasar ilmiah metode tuning 3 tahap (*Sobol 6D + Bayesian Optimization GP-EI + Local Fine Grid*), *metric-aligned early stopping*, dan analisis atas 182 trial CV (`60 + 61 + 61`) di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../../).
 
 ---
 

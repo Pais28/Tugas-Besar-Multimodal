@@ -1,6 +1,6 @@
 # Arsitektur, Prompt Ensemble, Loss, dan Formula Evaluasi
 
-Dokumen ini merinci seluruh formula matematis yang digunakan di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../).
+Dokumen ini merinci seluruh formula matematis yang digunakan di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../../).
 
 ---
 

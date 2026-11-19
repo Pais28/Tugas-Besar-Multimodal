@@ -1,9 +1,9 @@
 # Alur Pipeline dan Pencegahan Data Leakage
 
-Dokumen ini menjelaskan alur eksekusi end-to-end pada ketiga notebook di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../):
-- [`variant_a_linear_projection.ipynb`](../variant_a_linear_projection.ipynb)
-- [`variant_b_residual_bottleneck.ipynb`](../variant_b_residual_bottleneck.ipynb)
-- [`variant_c_linear_proj_residual_bn.ipynb`](../variant_c_linear_proj_residual_bn.ipynb)
+Dokumen ini menjelaskan alur eksekusi end-to-end pada ketiga notebook di [`M2/03_Eksperimen_Penyejajaran_Fusi`](../../):
+- [`TUNE_EXPERIMENT/variant_a_linear_projection.ipynb`](../../TUNE_EXPERIMENT/variant_a_linear_projection.ipynb)
+- [`TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb`](../../TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb)
+- [`TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb`](../../TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb)
 
 ---
 
@@ -63,7 +63,7 @@ Karena data olahan dari tahap `01_Data_dan_Etika_Data` dapat diperbarui di kemud
    - Jika `M2/01_Data_dan_Etika_Data/train.csv` dan `val.csv` sudah ada, gunakan folder tersebut secara otomatis.
    - Jika belum ada, gunakan dataset default mahasiswa di `M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/`.
 2. **Validasi Cache Berlapis (`_is_cache_valid`)**:
-   - Cache lokal (`outputs/<variant>/cache_embeddings/<split>_embeddings_<mode>.npz` + `.json`) hanya dimuat jika seluruh field berikut cocok:
+   - Cache lokal (`TUNE_EXPERIMENT/outputs/<variant>/cache_embeddings/<split>_embeddings_<mode>.npz` + `.json`) hanya dimuat jika seluruh field berikut cocok:
      - `csv_sha256` dari file CSV aktual
      - `n_rows` dan urutan array `image_ids`
      - `model_image_en`, `revision_image_en`, `model_text_id`, `revision_text_id`
@@ -74,7 +74,7 @@ Karena data olahan dari tahap `01_Data_dan_Etika_Data` dapat diperbarui di kemud
 
 ## 3. Audit Kebocoran Data (Anti-Leakage Guarantees)
 
-Dataset mahasiswa hanya menyediakan `train.csv` (2,072 baris) dan `val.csv` (275 baris), sedangkan split `test` ditahan hingga minggu evaluasi ([`README.txt`](../../../M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/README.txt)). Oleh karena itu, `val.csv` harus diperlakukan ketat sebagai *held-out evaluation split* pada bagian tuning:
+Dataset mahasiswa hanya menyediakan `train.csv` (2,072 baris) dan `val.csv` (275 baris), sedangkan split `test` ditahan hingga minggu evaluasi ([`README.txt`](../../../../M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/README.txt)). Oleh karena itu, `val.csv` harus diperlakukan ketat sebagai *held-out evaluation split* pada bagian tuning:
 
 1. **Split Disjoint**: Sel 4 memverifikasi `image_id` dan `file` antara `train_df` dan `val_df` tidak beririsan.
 2. **Tuning 100% di `train.csv`**: Fungsi `evaluate_config_cv` hanya menerima irisan indeks dari `CV_FOLDS` (`train.csv`). Setiap fold melatih pada ~1,658 baris dan memvalidasi pada ~414 baris.
@@ -85,6 +85,6 @@ Dataset mahasiswa hanya menyediakan `train.csv` (2,072 baris) dan `val.csv` (275
 
 ## 4. Pemisahan Artefak Baseline dan Tuning
 
-Agar eksperimen baseline dan hasil tuning tetap terisolasi dengan jelas di dalam `M2/03_Eksperimen_Penyejajaran_Fusi/`:
-- Bagian baseline (`CELL 9`–`CELL 10`) dan bagian tuning (`CELL 11`–`CELL 13`) menulis ke direktori terpisah (`outputs/<variant>/` vs `outputs/<variant>/tuning/`).
+Agar eksperimen baseline dan hasil tuning tetap terisolasi dengan jelas di dalam `M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/`:
+- Bagian baseline (`CELL 9`–`CELL 10`) dan bagian tuning (`CELL 11`–`CELL 13`) menulis ke direktori terpisah (`TUNE_EXPERIMENT/outputs/<variant>/` vs `TUNE_EXPERIMENT/outputs/<variant>/tuning/`).
 - Bagian Varian C (`CELL 14`) mengagregasi artefak Varian A, B, dan C sehingga perbandingan untuned vs tuned selalu dapat direproduksi ulang dari file CSV yang dihasilkan kode notebook itu sendiri.
