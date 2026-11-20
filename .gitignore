@@ -48,6 +48,7 @@ Desktop.ini
 *.swp
 *.swo
 *~
+*.bkp
 
 # Note:
 # - uv.lock is intentionally tracked for cross-platform reproducibility.
