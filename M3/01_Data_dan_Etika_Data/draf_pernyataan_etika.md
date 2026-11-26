@@ -1,6 +1,6 @@
 # Draf Pernyataan Etika dan Limitasi (M3 — Maksimal 1 Halaman)
 
-> **Catatan penggunaan:** Draf ringkas ini dirancang 1-ke-1 dengan struktur templat resmi `pernyataan-etika.typ` (maksimal satu halaman) dan menggabungkan hasil audit Peran 1 ([`outputs/audit_summary.json`](outputs/audit_summary.json)) dengan hasil evaluasi Peran 4 ([`M3/04_Evaluasi_dan_Uji_Kasus_Sulit/metrics/`](../04_Evaluasi_dan_Uji_Kasus_Sulit/metrics/)).
+> **Catatan penggunaan:** Draf ringkas ini dirancang maksimal satu halaman sesuai struktur Pernyataan Etika & Limitasi M3 dan menggabungkan hasil audit Peran 1 ([`outputs/audit_summary.json`](outputs/audit_summary.json)) dengan hasil evaluasi Peran 4 ([`M3/04_Evaluasi_dan_Uji_Kasus_Sulit/metrics/`](../04_Evaluasi_dan_Uji_Kasus_Sulit/metrics/)).
 
 ---
 

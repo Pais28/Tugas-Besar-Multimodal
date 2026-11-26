@@ -1,6 +1,6 @@
 # M3/01 — Data Terkurasi, Audit Keterwakilan, dan Draf Etika (Peran 1)
 
-Folder ini berisi dataset terkurasi M3 (`train.csv`, `val.csv`), notebook audit keterwakilan & anti-leakage, artefak tabel/grafik audit, serta draf 1 halaman Pernyataan Etika & Limitasi untuk `pernyataan-etika.typ`.
+Folder ini berisi dataset terkurasi M3 (`train.csv`, `val.csv`), notebook audit keterwakilan & anti-leakage, artefak tabel/grafik audit, serta draf 1 halaman Pernyataan Etika & Limitasi M3.
 
 > **Integrasi Pipeline (`01 -> 02 -> 03 -> 04`):** Karena `train.csv` dan `val.csv` tersedia di folder ini, fungsi `resolve_data_root()` di `M3/02`, `M3/03`, dan `M3/04` otomatis memprioritaskan dataset terkurasi `M3/01` dan melakukan invalidasi cache berbasis `SHA-256`. Berkas gambar tetap direferensikan dari bundel M1 (`0` gambar hilang).
 
@@ -10,7 +10,7 @@ Folder ini berisi dataset terkurasi M3 (`train.csv`, `val.csv`), notebook audit 
 
 - Dataset terkurasi (Peran 1): [`train.csv`](train.csv) (`N = 2.001`), [`val.csv`](val.csv) (`N = 274`) — **tidak menyentuh `test set`**.
 - Notebook audit: [`01_audit_keterwakilan_dan_etika.ipynb`](01_audit_keterwakilan_dan_etika.ipynb)
-- Draf 1 halaman untuk `pernyataan-etika.typ`: [`draf_pernyataan_etika.md`](draf_pernyataan_etika.md)
+- Draf 1 halaman Pernyataan Etika & Limitasi M3: [`draf_pernyataan_etika.md`](draf_pernyataan_etika.md)
 - Artefak audit (`outputs/`):
   - [`outputs/curation_diff_vs_m1.csv`](outputs/curation_diff_vs_m1.csv) — perbandingan anti-leakage & kurasi `M1 -> M3/01`
   - [`outputs/category_distribution.csv`](outputs/category_distribution.csv) — sebaran 11 kategori budaya (`train` vs `val`)

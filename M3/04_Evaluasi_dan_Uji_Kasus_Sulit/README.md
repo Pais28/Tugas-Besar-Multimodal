@@ -31,7 +31,7 @@ Folder ini menyimpan seluruh hasil metrik 4 arah, uji kasus sulit, dan grafik ya
 
 ---
 
-## 3. Tabel Siap Pakai untuk `laporan-m3.typ`
+## 3. Ringkasan Tabel Uji Kasus Sulit M3
 
 ### A. Rancangan Uji Kasus Sulit (5 Pasangan Gambar Real `val.csv`)
 
@@ -67,6 +67,18 @@ Folder ini menyimpan seluruh hasil metrik 4 arah, uji kasus sulit, dan grafik ya
 | 3 | `svl_140084416` | Relasi (`biru duduk & merah berdiri` vs tukar peran) | `0.4927` | `0.5073` | **Tidak** |
 | 4 | `svl_140084807` | Penanda Budaya (`Pura Ulun Danu Bali` vs `Prambanan DIY`) | `0.6182` | `0.3818` | Ya |
 | 5 | `svl_141004368` | Atribut & Komposisi (`dengan sayap emas indoor` vs `tanpa sayap outdoor`) | `0.7105` | `0.2895` | Ya |
+
+### D. Perbandingan Objek Tunggal (`single_obj_query`) vs Relasi / Minimal-Pair
+
+Sumber: [`hard_cases_single_vs_relation.csv`](./metrics/hard_cases_single_vs_relation.csv) (peringkat diukur terhadap seluruh galeri `val.csv` $N = 274$).
+
+| Kasus | `image_id` | Query Objek Tunggal (`single_obj_query`) | Rank Objek Tunggal (dari 274) | P 2-Way Objek Tunggal | P I2T Minimal-Pair (Negasi/Relasi) | Lolos I2T? |
+|---|---|---|---:|---:|---:|---|
+| 1 | `svl_140083990` | Nasi padang dengan dendeng dan perkedel kentang | `8.00` | `0.4949` | `0.5004` | Ya *(nyaris 50:50)* |
+| 2 | `svl_140084408` | Tiga penari Gambyong Jawa | `8.00` | `0.2890` | `0.6487` | Ya |
+| 3 | `svl_140084416` | Miniatur stupa Candi Borobudur dengan penari | `3.67` | `0.8645` | `0.4927` | **Tidak** |
+| 4 | `svl_140084807` | Pura Ulun Danu Beratan di Bali | `1.00` | `0.7591` | `0.6182` | Ya |
+| 5 | `svl_141004368` | Kostum karnaval Garuda Merah bersayap emas | `1.00` | `0.8402` | `0.7105` | Ya |
 
 ---
 

@@ -1,6 +1,6 @@
 # Analisis Uji Kasus Sulit dan Keterbatasan Arsitektur Dual-Encoder (M3)
 
-Dokumen ini menganalisis hasil eksekusi aktual dari [`M3/04_Evaluasi_dan_Uji_Kasus_Sulit/01_evaluasi_dan_uji_kasus_sulit.ipynb`](../../../04_Evaluasi_dan_Uji_Kasus_Sulit/01_evaluasi_dan_uji_kasus_sulit.ipynb) di atas dataset terkurasi `M3/01` (`train = 2.001`, `val = 274`) untuk bagian uji kasus sulit dan analisis pada `laporan-m3.typ`. *(Bagian keterwakilan data dan draf pernyataan etika berada pada cakupan Peran 1 di [`M3/01_Data_dan_Etika_Data/`](../../../01_Data_dan_Etika_Data/).)*
+Dokumen ini menganalisis hasil eksekusi aktual dari [`M3/04_Evaluasi_dan_Uji_Kasus_Sulit/01_evaluasi_dan_uji_kasus_sulit.ipynb`](../../../04_Evaluasi_dan_Uji_Kasus_Sulit/01_evaluasi_dan_uji_kasus_sulit.ipynb) di atas dataset terkurasi `M3/01` (`train = 2.001`, `val = 274`) untuk bagian uji kasus sulit dan analisis Laporan M3. *(Bagian keterwakilan data dan draf pernyataan etika berada pada cakupan Peran 1 di [`M3/01_Data_dan_Etika_Data/`](../../../01_Data_dan_Etika_Data/).)*
 
 ---
 
