@@ -1,5 +1,5 @@
 <mxfile host="Electron" agent="draw.io/29.6.6" version="29.6.6" pages="6">
-  <diagram id="m3_page_data_cache" name="1. Portable Data &amp; MT Cache">
+  <diagram id="m3_page_data_cache" name="1. Data &amp; Feature Cache">
     <mxGraphModel dx="1500" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1620" pageHeight="740" math="1" shadow="0">
       <root>
         <mxCell id="0"/>
@@ -16,10 +16,10 @@
         <mxCell id="b_14" value="Branch 4: Image Representation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=12;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=5;dashed=1;dashPattern=4 4;strokeWidth=1.0;" vertex="1" parent="1">
           <mxGeometry x="255" y="490" width="1110" height="130" as="geometry"/>
         </mxCell>
-        <mxCell id="b_15" value="Portable Data Resolver&lt;br&gt;SEA_VL_DATA_DIR&lt;br&gt;M3/01 \(\to\) M2/01 \(\to\) M1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
+        <mxCell id="b_15" value="Curated Dataset (M3/01)&lt;br&gt;train.csv (2,001) &amp;amp; val.csv (274)&lt;br&gt;SEA-VL Indonesian" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="25" y="235" width="185" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="b_16" value="Disjoint Split &amp;amp;&lt;br&gt;SHA-256 Fingerprint&lt;br&gt;CSV + Models + Prompts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
+        <mxCell id="b_16" value="Disjoint Split &amp;amp;&lt;br&gt;SHA-256 Verification&lt;br&gt;CSV + Models + Prompts" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
           <mxGeometry x="25" y="515" width="185" height="90" as="geometry"/>
         </mxCell>
         <mxCell id="b_17" value="caption_id&lt;br&gt;\(c_i^{\text{ID}}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">
@@ -114,7 +114,7 @@
         <mxCell id="e_40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=classic;endFill=1;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="b_15" target="b_16">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="e_41" value="Verify / Auto-Invalidate on M3/01 Update" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=5 4;endArrow=classic;endFill=1;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="b_16" target="b_35">
+        <mxCell id="e_41" value="Verify / Invalidate Cache" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;dashed=1;dashPattern=5 4;endArrow=classic;endFill=1;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="b_16" target="b_35">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="117" y="665"/>

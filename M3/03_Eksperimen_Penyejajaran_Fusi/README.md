@@ -71,7 +71,7 @@ Detail lengkap tersedia di [`M3/04_Evaluasi_dan_Uji_Kasus_Sulit`](../04_Evaluasi
    - [`02_analisis_uji_kasus_sulit_dan_etika.md`](./DOCS/explaination/02_analisis_uji_kasus_sulit_dan_etika.md) — Analisis kritis uji kasus sulit M3 (negasi, atribut, relasi, penanda budaya) dan keterbatasan arsitektur *dual-encoder*.
 
 2. **Diagram Arsitektur & Pipeline ([`DOCS/DRAW.IO/Multimodal_M3.drawio`](./DOCS/DRAW.IO/Multimodal_M3.drawio))** *(monokrom sharp, MathJax native, 6 halaman)*:
-   - Halaman 1: `1. Portable Data & MT Cache` — Resolver dataset portabel (`M3/01 -> M2/01 -> M1`), 4 cabang ekstraksi beku, dan validasi cache `SHA-256`.
+   - Halaman 1: `1. Data & Feature Cache` — Dataset terkurasi `M3/01` (`train=2.001`, `val=274`), 4 cabang ekstraksi beku, dan validasi cache `SHA-256`.
    - Halaman 2: `2. Dual-Target Adapter (c)` — Dekomposisi `DualTargetResidualAdapter` (`395,393` parameter), Ridge Init, dan Dual-Target Loss (`E` + `T_EN`).
    - Halaman 3: `3. MT Ensemble & Fusion (b)+(c)` — Alur inferensi cabang `(c)` + cabang `(b)` (`opus-mt-id-en` + `mt_pe3`) dan *Weighted Spherical Fusion* tanpa memakai `T_EN`.
    - Halaman 4: `4. CV Tuning & Clean Refit` — Alur 5-Fold CV zero-leakage di `M3/02` (`N = 2.001`) menuju Protokol A Refit di `M3/03` dan evaluasi `M3/04` (`N = 274`).
