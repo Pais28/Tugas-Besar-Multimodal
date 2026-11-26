@@ -1,0 +1,12 @@
+category,train_count,train_pct,val_count,val_pct,total_count,total_pct,m1_total_count,delta_vs_m1
+kuliner,959,47.93,134,48.91,1093,48.04,898,195
+tarian,236,11.79,32,11.68,268,11.78,275,-7
+arsitektur/bangunan,201,10.04,28,10.22,229,10.07,203,26
+lain-lain,191,9.55,22,8.03,213,9.36,446,-233
+tempat/alam,127,6.35,17,6.2,144,6.33,146,-2
+wayang/seni,90,4.5,14,5.11,104,4.57,150,-46
+pakaian/tekstil,72,3.6,9,3.28,81,3.56,105,-24
+transportasi,47,2.35,7,2.55,54,2.37,34,20
+flora/fauna,43,2.15,6,2.19,49,2.15,66,-17
+upacara/ritual,32,1.6,4,1.46,36,1.58,20,16
+alat musik,3,0.15,1,0.36,4,0.18,4,0

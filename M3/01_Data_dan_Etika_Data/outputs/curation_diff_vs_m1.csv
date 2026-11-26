@@ -1,0 +1,11 @@
+aspek,M1_asli,M3_01_kurasi,keterangan
+Jumlah baris train,2072,2001,"70 duplikat/overlap dibuang, 1 alat musik dipindah ke val"
+Jumlah baris val,275,274,"2 duplikat dibuang, 1 alat musik (svl_147562903) masuk dari train"
+Perpindahan M1 val -> M3 train (leakage),0,0,0 baris val lama masuk ke train baru
+Overlap image_id & file lintas split,0,0,Disjoint penuh
+Duplikat gambar lintas split (dHash <= 4),1,0,Pasangan svl_141004060 vs svl_143496781 dibersihkan
+Overlap caption_id identik lintas split,10,0,Seluruh overlap teks lintas split dihilangkan
+Overlap caption_en identik lintas split,10,0,Seluruh overlap teks lintas split dihilangkan
+Duplikat caption_id internal (train / val),49 / 1,0 / 0,Bebas duplikat internal
+Perbaikan label category,0,343,Reklasifikasi dari lain-lain ke kategori spesifik
+Perbaikan caption_id / caption_en,0,23 / 15,"Perbaikan bahasa tertukar, typo, dan spasi ganda"

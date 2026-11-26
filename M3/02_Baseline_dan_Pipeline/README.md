@@ -34,7 +34,19 @@ Setiap kali `train.csv` atau `val.csv` berubah satu karakter pun, pemeriksaan **
 
 ---
 
-## 3. Cara Menjalankan
+## 3. Hasil Tuning Terbaru pada Dataset Terkurasi `M3/01`
+
+- **Dataset aktif (`resolve_data_root`)**: `M3/01_Data_dan_Etika_Data/` (`train.csv`: `N = 2.001`, `val.csv`: `N = 274`, `0` leakage).
+- **Konfigurasi terbaik (`outputs/best_config.json`)**:
+  - `DualTargetResidualAdapter` (`embed_dim=512`, `hidden_dim=128`, `395.393` parameter dilatih, `ridge_alpha=1.47`)
+  - `lr=7.15e-4`, `temp=0.0571`, `lambda_distill=0.626`, `beta_cos=0.044`, `dropout=0.329`, `wd=1e-2`, `bs=256`, `epochs=15`
+  - Fusi: `mt_mode="mt_pe3"`, `w_mt=0.65`, `use_centering=False`
+- **Skor 5-Fold CV (`train.csv` saja)**:
+  - MT Only: `0.2651` | Adapter Only: `0.2614` | **Fused `(b)+(c)`: `0.3251 ± 0.0205`** (`mAP@10 = 0.4402`, `I2T R@1 = 0.3328`, `T2I R@1 = 0.3174`).
+
+---
+
+## 4. Cara Menjalankan
 
 ```bash
 uv sync

@@ -475,7 +475,7 @@
         <mxCell id="b_12" value="M3/03: Clean Refit &amp; M3/04: Evaluation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=12;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=5;dashed=1;dashPattern=4 4;strokeWidth=1.0;" vertex="1" parent="1">
           <mxGeometry x="1135" y="25" width="465" height="560" as="geometry"/>
         </mxCell>
-        <mxCell id="b_13" value="train.csv&lt;br&gt;\(N = 2{,}072\)&lt;br&gt;Verified Cache" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">
+        <mxCell id="b_13" value="M3/01 train.csv&lt;br&gt;\(N = 2{,}001\)&lt;br&gt;Verified Cache" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">
           <mxGeometry x="40" y="85" width="170" height="80" as="geometry"/>
         </mxCell>
         <mxCell id="b_14" value="Stratified 5-Fold CV&lt;br&gt;(category, \(&lt;5 \to\) _rare_)&lt;br&gt;Per-Fold Ridge Init" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">
@@ -496,13 +496,13 @@
         <mxCell id="b_19" value="Zero-Leakage Selection&lt;br&gt;\(\max\;\text{CV Mean ID R@1}\)&lt;br&gt;(tie: Mean ID mAP@10)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">
           <mxGeometry x="585" y="395" width="270" height="85" as="geometry"/>
         </mxCell>
-        <mxCell id="b_20" value="best_config.json&lt;br&gt;\(\lambda^*,\; w_{\text{mt}}^*,\; \text{median\_ep}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
+        <mxCell id="b_20" value="best_config.json&lt;br&gt;\(\lambda^*,\; w_{\text{mt}}^*,\; \text{ep}=15\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="900" y="290" width="185" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="b_21" value="M3/03: Protocol A Refit&lt;br&gt;100% train.csv&lt;br&gt;3 Seeds [42, 123, 7]&lt;br&gt;Checkpoints (.pt)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
+        <mxCell id="b_21" value="M3/03: Protocol A Refit&lt;br&gt;100% M3/01 train.csv&lt;br&gt;3 Seeds [42, 123, 7]&lt;br&gt;Checkpoints (.pt)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="1165" y="115" width="200" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="b_22" value="val.csv (\(N = 275\))&lt;br&gt;Held-Out Split&lt;br&gt;(Zero Leakage)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
+        <mxCell id="b_22" value="M3/01 val.csv (\(N = 274\))&lt;br&gt;Held-Out Split&lt;br&gt;(Zero Leakage)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
           <mxGeometry x="1165" y="420" width="200" height="85" as="geometry"/>
         </mxCell>
         <mxCell id="b_23" value="M3/04 Evaluation&lt;br&gt;4-Way Metrics&lt;br&gt;Hard-Case Suite&lt;br&gt;Charts &amp;amp; Tables" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
@@ -570,7 +570,7 @@
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-        <mxCell id="b_11" value="Representations on Held-Out val.csv (M = 275)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=12;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=5;dashed=1;dashPattern=4 4;strokeWidth=1.0;" vertex="1" parent="1">
+        <mxCell id="b_11" value="Representations on Held-Out M3/01 val.csv (M = 274)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=12;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=5;dashed=1;dashPattern=4 4;strokeWidth=1.0;" vertex="1" parent="1">
           <mxGeometry x="20" y="25" width="585" height="505" as="geometry"/>
         </mxCell>
         <mxCell id="b_12" value="4-Direction Similarity &amp; Ranking" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontSize=12;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=5;dashed=1;dashPattern=4 4;strokeWidth=1.0;" vertex="1" parent="1">
@@ -591,13 +591,13 @@
         <mxCell id="b_17" value="Fused System (b)+(c)&lt;br&gt;\(z_{\text{fused}}\) (3 Seeds)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="45" y="355" width="220" height="80" as="geometry"/>
         </mxCell>
-        <mxCell id="b_18" value="Evaluated ID Matrix&lt;br&gt;\(Z \in \mathbb{R}^{275 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
+        <mxCell id="b_18" value="Evaluated ID Matrix&lt;br&gt;\(Z \in \mathbb{R}^{274 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="350" y="95" width="225" height="85" as="geometry"/>
         </mxCell>
-        <mxCell id="b_19" value="Image Matrix&lt;br&gt;\(E \in \mathbb{R}^{275 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
+        <mxCell id="b_19" value="Image Matrix&lt;br&gt;\(E \in \mathbb{R}^{274 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;strokeWidth=1.8;" vertex="1" parent="1">
           <mxGeometry x="350" y="235" width="225" height="85" as="geometry"/>
         </mxCell>
-        <mxCell id="b_20" value="EN Reference Matrix&lt;br&gt;\(T_{\text{EN}} \in \mathbb{R}^{275 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
+        <mxCell id="b_20" value="EN Reference Matrix&lt;br&gt;\(T_{\text{EN}} \in \mathbb{R}^{274 \times 512}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;dashed=1;dashPattern=6 4;strokeWidth=1.2;" vertex="1" parent="1">
           <mxGeometry x="350" y="385" width="225" height="85" as="geometry"/>
         </mxCell>
         <mxCell id="b_21" value="I2T-ID: \(E Z^{\mathsf{T}}\)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;strokeWidth=1.2;" vertex="1" parent="1">

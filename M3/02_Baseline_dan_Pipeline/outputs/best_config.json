@@ -1,10 +1,10 @@
 {
   "variant": "dual_target_adapter_plus_mt_fusion",
-  "created_at_jakarta": "2026-11-26T17:22:26.494108+07:00",
-  "data_root_used": "/home/sina/Code/Tugas/SEM7/multimodal/tubes/Tugas-Besar-Multimodal/M1/02_Baseline_dan_Pipeline/bundle-mahasiswa",
+  "created_at_jakarta": "2026-11-26T19:46:59.179161+07:00",
+  "data_root_used": "/home/sina/Code/Tugas/SEM7/multimodal/tubes/Tugas-Besar-Multimodal/M3/01_Data_dan_Etika_Data",
   "split_sha256": {
-    "train": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
-    "val": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe"
+    "train": "00903f03a7eac1f454987d02254947776dbddc948656deb5bccc8d2236dd9a64",
+    "val": "aec09180168ac00a7cc5f5354d534561b379d0ab7568b1d31646b002c3357a63"
   },
   "models": {
     "image_en": "sentence-transformers/clip-ViT-B-32",
@@ -27,7 +27,7 @@
     "weight_decay": 0.01,
     "batch_size": 256,
     "warmup_epochs": 0,
-    "epochs": 19,
+    "epochs": 15,
     "eta_min_ratio": 0.05,
     "grad_clip_norm": 1.0
   },
@@ -37,12 +37,12 @@
     "use_centering": false
   },
   "cv_scores_train_only": {
-    "adapter_only_R@1": 0.266401257202724,
-    "mt_only_R@1": 0.2654304173214598,
-    "fused_R@1": 0.3247907572318258,
-    "fused_std_R@1": 0.0191539371201048,
-    "fused_mAP@10": 0.4429879499594883,
-    "fused_i2t_R@1": 0.3286502531866597,
-    "fused_t2i_R@1": 0.320931261276992
+    "adapter_only_R@1": 0.2613809226932668,
+    "mt_only_R@1": 0.2651184538653367,
+    "fused_R@1": 0.32509912718204487,
+    "fused_std_R@1": 0.02054965825889051,
+    "fused_mAP@10": 0.44017568924909944,
+    "fused_i2t_R@1": 0.3328478802992519,
+    "fused_t2i_R@1": 0.3173503740648379
   }
 }

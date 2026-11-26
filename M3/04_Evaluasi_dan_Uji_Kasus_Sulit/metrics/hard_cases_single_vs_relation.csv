@@ -1,6 +1,6 @@
-case_no,image_id,jenis_kasus,single_obj_query,single_obj_rank_275,single_obj_P_2way,hard_query_rank_275,hard_query_P_2way,i2t_minimal_pair_P_benar,i2t_minimal_pair_lolos
-1,svl_140083990,Negasi,Nasi padang dengan dendeng dan perkedel kentang,7.0,0.4989,4.0,0.6008,0.4888,Tidak
-2,svl_140084408,Atribut (Warna & Pose),Tiga penari Gambyong Jawa,7.67,0.2736,1.0,0.5231,0.6481,Ya
-3,svl_140084416,Relasi Spasial & Aksi,Miniatur stupa Candi Borobudur dengan penari,3.33,0.8629,1.0,0.8855,0.4955,Tidak
-4,svl_140084807,Penanda Budaya,Pura Ulun Danu Beratan di Bali,1.0,0.7664,1.0,0.7201,0.6258,Ya
-5,svl_141004368,Atribut & Komposisi,Kostum karnaval Garuda Merah bersayap emas,1.0,0.8393,1.0,0.9023,0.7161,Ya
+case_no,image_id,jenis_kasus,single_obj_query,single_obj_rank,single_obj_P_2way,hard_query_rank,hard_query_P_2way,i2t_minimal_pair_P_benar,i2t_minimal_pair_lolos
+1,svl_140083990,Negasi,Nasi padang dengan dendeng dan perkedel kentang,8.0,0.4949,4.0,0.6021,0.5004,Ya
+2,svl_140084408,Atribut (Warna & Pose),Tiga penari Gambyong Jawa,8.0,0.289,1.0,0.5228,0.6487,Ya
+3,svl_140084416,Relasi Spasial & Aksi,Miniatur stupa Candi Borobudur dengan penari,3.67,0.8645,1.0,0.8871,0.4927,Tidak
+4,svl_140084807,Penanda Budaya,Pura Ulun Danu Beratan di Bali,1.0,0.7591,1.0,0.7299,0.6182,Ya
+5,svl_141004368,Atribut & Komposisi,Kostum karnaval Garuda Merah bersayap emas,1.0,0.8402,1.0,0.8982,0.7105,Ya

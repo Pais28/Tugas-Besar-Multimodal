@@ -10,7 +10,7 @@ Dokumen ini menjelaskan arsitektur alur kerja tiga tahap pada Milestone 3:
 ## 1. Pemisahan Tanggung Jawab Pipeline
 
 ```text
-[M3/01_Data_dan_Etika_Data/]  (prioritas utama; fallback -> M2/01 -> M1 bundle)
+[M3/01_Data_dan_Etika_Data/]  (AKTIF: train=2.001, val=274, 0 leakage + audit & draf etika)
             |
             v
 [M3/02_Baseline_dan_Pipeline/]
@@ -22,7 +22,7 @@ Dokumen ini menjelaskan arsitektur alur kerja tiga tahap pada Milestone 3:
             v
 [M3/03_Eksperimen_Penyejajaran_Fusi/]
   - Membaca best_config.json dari M3/02
-  - Protokol A Refit pada 100% train.csv selama median_epoch (3 seed: 42, 123, 7)
+  - Protokol A Refit pada 100% train.csv selama median_epoch=15 (3 seed: 42, 123, 7)
   - Ekspor: checkpoints (.pt), statistik centering train, prediksi val, run_metadata.json
             |
             v

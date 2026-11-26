@@ -1,9 +1,9 @@
 variant,direction,R@1_ID,R@1_EN,gap_pp
-Baseline M1 (Frozen ID),image_to_text,0.214545,0.443636,22.909
-Baseline M1 (Frozen ID),text_to_image,0.196364,0.378182,18.182
-MT Only (b),image_to_text,0.370909,0.443636,7.273
-MT Only (b),text_to_image,0.294545,0.378182,8.364
-Dual-Target Adapter Only (c),image_to_text,0.311515,0.443636,13.212
-Dual-Target Adapter Only (c),text_to_image,0.293333,0.378182,8.485
-Fused Dual-Target + MT (b)+(c),image_to_text,0.397576,0.443636,4.606
-Fused Dual-Target + MT (b)+(c),text_to_image,0.357576,0.378182,2.061
+Baseline M1 (Frozen ID),image_to_text,0.211679,0.452555,24.088
+Baseline M1 (Frozen ID),text_to_image,0.20073,0.386861,18.613
+MT Only (b),image_to_text,0.368613,0.452555,8.394
+MT Only (b),text_to_image,0.29927,0.386861,8.759
+Dual-Target Adapter Only (c),image_to_text,0.306569,0.452555,14.599
+Dual-Target Adapter Only (c),text_to_image,0.282238,0.386861,10.462
+Fused Dual-Target + MT (b)+(c),image_to_text,0.40146,0.452555,5.109
+Fused Dual-Target + MT (b)+(c),text_to_image,0.351582,0.386861,3.528

@@ -1,7 +1,7 @@
 {
   "split": "train",
-  "csv_sha256": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
-  "n_rows": 2072,
+  "csv_sha256": "00903f03a7eac1f454987d02254947776dbddc948656deb5bccc8d2236dd9a64",
+  "n_rows": 2001,
   "model_image_en": "sentence-transformers/clip-ViT-B-32",
   "model_text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
   "mt_model_name": "Helsinki-NLP/opus-mt-id-en",

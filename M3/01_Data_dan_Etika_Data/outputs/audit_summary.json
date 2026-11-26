@@ -1,0 +1,101 @@
+{
+  "dataset_dir": "/home/sina/Code/Tugas/SEM7/multimodal/tubes/Tugas-Besar-Multimodal/M3/01_Data_dan_Etika_Data",
+  "n_train": 2001,
+  "n_val": 274,
+  "n_total": 2275,
+  "audit_m1": {
+    "n_train": 2072,
+    "n_val": 275,
+    "n_total": 2347,
+    "null_cells_total": 0,
+    "overlap_image_id": 0,
+    "overlap_file": 0,
+    "overlap_img_md5": 0,
+    "overlap_img_dhash_le4": 1,
+    "overlap_caption_id_exact": 10,
+    "overlap_caption_en_exact": 10,
+    "within_train_dup_caption_id": 49,
+    "within_val_dup_caption_id": 1,
+    "dhash_le4_examples": [
+      [
+        "svl_141004060",
+        "svl_143496781",
+        0
+      ]
+    ]
+  },
+  "audit_m3": {
+    "n_train": 2001,
+    "n_val": 274,
+    "n_total": 2275,
+    "null_cells_total": 0,
+    "overlap_image_id": 0,
+    "overlap_file": 0,
+    "overlap_img_md5": 0,
+    "overlap_img_dhash_le4": 0,
+    "overlap_caption_id_exact": 0,
+    "overlap_caption_en_exact": 0,
+    "within_train_dup_caption_id": 0,
+    "within_val_dup_caption_id": 0,
+    "dhash_le4_examples": []
+  },
+  "field_changes_vs_m1": {
+    "file": 0,
+    "caption_en": 15,
+    "caption_id": 23,
+    "native_lang": 0,
+    "loc": 0,
+    "category": 343,
+    "relevance": 0,
+    "caption_fit": 0,
+    "img_quality": 0,
+    "n_annotator": 0,
+    "width": 1,
+    "height": 1,
+    "split": 1
+  },
+  "moved_train_to_val_ids": [
+    "svl_147562903"
+  ],
+  "moved_val_to_train_ids": [],
+  "removed_from_m1_train_count": 70,
+  "removed_from_m1_val_ids": [
+    "svl_147563401",
+    "svl_147563431"
+  ],
+  "top_category": {
+    "category": "kuliner",
+    "train_count": 959,
+    "train_pct": 47.93,
+    "val_count": 134,
+    "val_pct": 48.91,
+    "total_count": 1093,
+    "total_pct": 48.04,
+    "m1_total_count": 898,
+    "delta_vs_m1": 195
+  },
+  "smallest_category": {
+    "category": "alat musik",
+    "train_count": 3,
+    "train_pct": 0.15,
+    "val_count": 1,
+    "val_pct": 0.36,
+    "total_count": 4,
+    "total_pct": 0.18,
+    "m1_total_count": 4,
+    "delta_vs_m1": 0
+  },
+  "explicit_region_mentions_total": 975,
+  "explicit_region_mentions_pct": 42.86,
+  "java_bali_jakarta_unique_rows": 685,
+  "java_bali_jakarta_share_of_explicit_pct": 70.26,
+  "kalimantan_sulawesi_nt_maluku_papua_unique_rows": 91,
+  "kalimantan_sulawesi_nt_maluku_papua_share_of_explicit_pct": 9.33,
+  "native_lang_counts": {
+    "Indonesian (ind)": 2265,
+    "Javanese (jav)": 10
+  },
+  "asean_shared_heritage_rows": 67,
+  "avg_words_caption_id": 12.69,
+  "avg_words_caption_en": 13.94
+}
