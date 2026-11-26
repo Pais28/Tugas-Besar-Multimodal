@@ -1,0 +1,9 @@
+{
+  "variant": "dual_target_adapter_plus_mt_fusion",
+  "n_train": 2072,
+  "n_val": 275,
+  "t2i_hard_cases_passed": 8,
+  "t2i_hard_cases_total": 10,
+  "i2t_minimal_pair_passed": 3,
+  "i2t_minimal_pair_total": 5
+}

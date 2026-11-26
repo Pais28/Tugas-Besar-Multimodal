@@ -1,0 +1,48 @@
+{
+  "variant": "dual_target_adapter_plus_mt_fusion",
+  "created_at_jakarta": "2026-11-26T17:22:26.494108+07:00",
+  "data_root_used": "/home/sina/Code/Tugas/SEM7/multimodal/tubes/Tugas-Besar-Multimodal/M1/02_Baseline_dan_Pipeline/bundle-mahasiswa",
+  "split_sha256": {
+    "train": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+    "val": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe"
+  },
+  "models": {
+    "image_en": "sentence-transformers/clip-ViT-B-32",
+    "text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+    "mt_id_to_en": "Helsinki-NLP/opus-mt-id-en",
+    "mt_num_beams": 1
+  },
+  "architecture": {
+    "embed_dim": 512,
+    "hidden_dim": 128,
+    "trainable_params": 395393
+  },
+  "adapter_hparams": {
+    "learning_rate": 0.000715,
+    "temperature": 0.0571,
+    "lambda_distill": 0.626,
+    "beta_cos": 0.044,
+    "dropout": 0.329,
+    "ridge_alpha": 1.47,
+    "weight_decay": 0.01,
+    "batch_size": 256,
+    "warmup_epochs": 0,
+    "epochs": 19,
+    "eta_min_ratio": 0.05,
+    "grad_clip_norm": 1.0
+  },
+  "fusion_hparams": {
+    "mt_mode": "mt_pe3",
+    "w_mt": 0.65,
+    "use_centering": false
+  },
+  "cv_scores_train_only": {
+    "adapter_only_R@1": 0.266401257202724,
+    "mt_only_R@1": 0.2654304173214598,
+    "fused_R@1": 0.3247907572318258,
+    "fused_std_R@1": 0.0191539371201048,
+    "fused_mAP@10": 0.4429879499594883,
+    "fused_i2t_R@1": 0.3286502531866597,
+    "fused_t2i_R@1": 0.320931261276992
+  }
+}

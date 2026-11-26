@@ -1,0 +1,31 @@
+{
+  "split": "train",
+  "csv_sha256": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+  "n_rows": 2072,
+  "model_image_en": "sentence-transformers/clip-ViT-B-32",
+  "model_text_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+  "mt_model_name": "Helsinki-NLP/opus-mt-id-en",
+  "mt_num_beams": 1,
+  "mt_prompt_specs": {
+    "mt_raw": {
+      "templates": [
+        "{t}"
+      ],
+      "weights": [
+        1.0
+      ]
+    },
+    "mt_pe3": {
+      "templates": [
+        "{t}",
+        "a photo of {t}",
+        "a photo of {t}, Indonesian culture"
+      ],
+      "weights": [
+        0.5,
+        0.25,
+        0.25
+      ]
+    }
+  }
+}

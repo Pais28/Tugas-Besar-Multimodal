@@ -1,0 +1,6 @@
+case_no,image_id,jenis_kasus,caption_benar,caption_pengecoh,sim_benar,sim_pengecoh,P_benar,P_pengecoh,margin,lolos
+1,svl_140083990,Negasi,Nasi padang dengan dendeng balado dan perkedel kentang,Nasi padang dengan dendeng balado tanpa perkedel kentang,0.3116,0.3148,0.4888,0.5112,-0.0224,Tidak
+2,svl_140084408,Atribut (Warna & Pose),Tiga penari Gambyong berbaju hijau dan berselendang oranye mengangkat selendang,Tiga penari Gambyong berbaju oranye dan berselendang hijau sedang duduk,0.3943,0.3516,0.6481,0.3519,0.2962,Ya
+3,svl_140084416,Relasi Spasial & Aksi,Penari berbaju biru duduk di samping stupa sementara penari berbaju merah berdiri di belakang stupa,Penari berbaju merah duduk di samping stupa sementara penari berbaju biru berdiri di belakang stupa,0.344,0.3453,0.4955,0.5045,-0.009,Tidak
+4,svl_140084807,Penanda Budaya,Seorang wanita berfoto di area Pura Ulun Danu Beratan di Bali,Seorang wanita berfoto di area Candi Prambanan di Yogyakarta,0.3331,0.2971,0.6258,0.3742,0.2515,Ya
+5,svl_141004368,Atribut & Komposisi,Peserta karnaval berkostum merah dengan sayap emas besar di dalam lobi,Peserta karnaval berkostum merah tanpa sayap emas di luar ruangan,0.3415,0.2767,0.7161,0.2839,0.4322,Ya
