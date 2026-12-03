@@ -1,4 +1,4 @@
-#import "../_shared/lib.typ": *
+#import "../../Typst/_shared/lib.typ": *
 
 #show: instruksi.with(
   kunci: "m4",
@@ -74,5 +74,6 @@ Kumpulkan lewat LMS: PDF protokol (`m4_protokol_kelompok_NN.pdf`) dan `hasil_tes
 periksa isi berkas sebelum mengirim.
 
 ```bash
-typst compile --root . m4/protokol-m4.typ m4/m4_protokol_kelompok_NN.pdf
+typst compile --root . --font-path Typst/_shared/fonts \
+  M4/m4-lms/protokol-m4.typ M4/m4-lms/m4_protokol_kelompok_NN.pdf
 ```

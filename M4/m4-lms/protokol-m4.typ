@@ -1,7 +1,8 @@
-// M4: Protokol evaluasi dan pengajuan test privat  ·  templat kelompok
-// Ganti semua teks ungu ⟦…⟧. Data kelompok diisi di ../grup.typ.
-#import "../_shared/lib.typ": *
-#import "../grup.typ": grup
+// M4: Protokol evaluasi dan pengajuan test privat  ·  templat kelompok (terisi)
+// Struktur mengikuti templat asli dosen; data dari M4/*/outputs (lihat catatan di tiap bagian).
+// Data kelompok diisi di Typst/grup.typ.
+#import "../../Typst/_shared/lib.typ": *
+#import "../../Typst/grup.typ": grup
 
 #show: deliverable.with(
   kunci: "m4",
@@ -11,51 +12,106 @@
   grup: grup,
 )
 
+// Tabel terisi dengan gaya tabel-isian templat (kepala biru, isi mantel, garis 0.5pt).
+#let tabel-terisi(kepala, ..baris, lebar: auto) = {
+  set text(size: 9.5pt)
+  table(
+    columns: if lebar == auto { (1fr,) * kepala.len() } else { lebar },
+    inset: 7pt,
+    stroke: 0.5pt + c-surface,
+    fill: (x, y) => if y == 0 { c-mantle } else { none },
+    table.header(..kepala.map(h => text(font: f-sans, weight: "bold", fill: c-blue, size: 8.8pt)[#h])),
+    ..baris,
+  )
+}
+#let keterangan(body) = v(-0.2em) + text(size: 9pt, fill: c-sub)[#body]
+
 = Ringkasan
 
-Evaluasi memakai 2.275 pasangan data dengan 2.001 train dan 274 val pada tiga skenario: default, group kategori, dan random. Empat pendekatan (M2-A/B/C dan M3) dijalankan dengan seed 42, 123, dan 7. M3 memperoleh R\@1 dan mAP\@10 tertinggi pada arah teks ID → gambar di semua skenario. Audit tidak menemukan kandidat pHash train--val; test privat memiliki 181 kueri dan 416 gambar tanpa ground truth, sehingga metrik test dilaporkan N/A.
+Evaluasi memakai 2.275 pasangan data yang dibagi menjadi 2.001 train dan 274 val (split seed 42) pada tiga
+skenario: default, group kategori, dan random. Empat pendekatan (M2-A, M2-B, M2-C, dan M3) dijalankan pada
+setiap skenario dengan seed 42, 123, dan 7 (36 run terkontrol), ditambah 12 checkpoint asli yang direproduksi
+sebagai pembanding historis. Pada arah utama teks ID → gambar, M3 memperoleh Recall\@1 dan mAP\@10 tertinggi di
+semua skenario. Audit leakage tidak menemukan kandidat pHash antar-split train--val; kandidat caption mirip
+lintas split hanya muncul pada skenario default (2) dan random (3), tidak pada group. Test privat terdiri dari
+181 kueri dan 416 gambar galeri tanpa ground truth, sehingga metrik test dilaporkan N/A dan yang dikumpulkan
+adalah prediksi top-10.
 
 = Protokol evaluasi
 
 == Pembagian data
 
-#table(
-  columns: (2.4cm, 2.8cm, 5cm, 1fr), inset: 7pt,
-  [Train], [2.001], [CSV M3; split tetap], [Pelatihan],
-  [Val], [274], [Default / group / random], [Metrik validasi],
-  [Test privat], [181 × 416], [Bundle test; tanpa label], [Prediksi top-10],
+#tabel-terisi(
+  ([Split], [Jumlah baris], [Sumber / cara membagi], [Dipakai untuk]),
+  lebar: (2.4cm, 2.8cm, 5cm, 1fr),
+  [Train], [2.001], [M3/01_Data_dan_Etika_Data/train.csv; tetap di semua skenario], [Pelatihan],
+  [Val], [274], [Split seed 42, tiga skenario: default, group kategori, random], [Metrik validasi dan pemilihan model],
+  [Test privat], [181 kueri × 416 gambar], [Bundle test (kueri-test.csv, galeri-test.csv); tanpa label], [Prediksi top-10, satu kali pengajuan],
 )
+#keterangan[Baris: train, val, test (privat, dipegang Dosen Pengampu). Rincian split per skenario ada di
+01_Data_dan_Etika_Data/outputs/split_summary.json.]
+
+Pada skenario default dan random, kategori val tumpang tindih dengan train (10--11 kategori). Pada skenario
+group, val hanya berisi tiga kategori yang seluruhnya tidak muncul di train: flora/fauna, pakaian/tekstil,
+dan tempat/alam.
 
 == Metrik, jumlah run, dan seed
 
-Metrik: Recall\@1, Recall\@5, Recall\@10, dan mAP\@10 pada arah teks ID → gambar. Hasil utama adalah mean ± sample SD dari tiga seed (42, 123, 7). Total terdapat 36 run terkontrol; 12 checkpoint asli juga direproduksi sebagai pembanding historis.
+Metrik: Recall\@1, Recall\@5, Recall\@10, dan mAP\@10 pada arah teks ID → gambar (utama); tiga arah lain
+(teks EN → gambar, gambar → teks ID, gambar → teks EN) dipakai sebagai pembanding. Hasil utama dilaporkan
+sebagai mean ± sample SD dari tiga seed (42, 123, 7). Total 36 run terkontrol (4 pendekatan × 3 skenario ×
+3 seed); 12 checkpoint asli juga dievaluasi ulang sebagai pembanding historis. Seluruh eksekusi dicatat di
+run_manifest.csv beserta sha256 skrip compare_m2_m3.py agar dapat direproduksi.
 
 == Penanganan kelas yang jarang
 
-Metrik per kategori disimpan di `outputs/per_category_metrics.csv`. Kategori dengan sedikit contoh tetap dilaporkan dengan jumlah kueri (`n_query`); interpretasi dipisahkan dari rata-rata keseluruhan.
+Metrik per kategori disimpan di per_category_metrics.csv. Kategori val dengan kueri sedikit -- alat musik
+(1 kueri), upacara/ritual (4), flora/fauna (6), dan transportasi (7) -- tetap dilaporkan dengan jumlah kuerinya
+(n_query) dan tidak dijadikan dasar klaim keseluruhan; interpretasi per kategori dipisahkan dari rata-rata
+keseluruhan yang didominasi kategori besar seperti kuliner (134 kueri).
 
 == Bentuk tabel hasil akhir
 
-#table(
-  columns: (2.7cm, 2.2cm, 1.4cm, 1.4cm, 1.4cm, 1.8cm), inset: 5pt,
-  [Split], [Model], [R\@1], [R\@5], [R\@10], [mAP\@10],
-  [Default], [M2-A/B/C/M3], [persen], [persen], [persen], [persen],
-  [Group], [M2-A/B/C/M3], [persen], [persen], [persen], [persen],
-  [Random], [M2-A/B/C/M3], [persen], [persen], [persen], [persen],
+Kerangka tabel hasil akhir: baris per kombinasi skenario split dan model, kolom metrik dalam persen
+(mean ± SD atas seed 42, 123, 7). Tabel berikut sudah terisi angka arah teks ID → gambar untuk keempat
+pendekatan; angka per seed dan tiga arah lainnya ada di metrics_summary.csv dan metrics_all_seeds.csv.
+
+#tabel-terisi(
+  ([Skema], [Model], [R\@1], [R\@5], [R\@10], [mAP\@10]),
+  lebar: (2cm, 1.8cm, 1fr, 1fr, 1fr, 1fr),
+  [Default], [M2-A], [31,75 ± 0,36], [61,44 ± 0,21], [69,95 ± 0,76], [43,61 ± 0,14],
+  [], [M2-B], [26,28 ± 0,36], [56,33 ± 1,11], [70,92 ± 0,42], [39,40 ± 0,17],
+  [], [M2-C], [29,32 ± 0,76], [59,25 ± 0,21], [71,41 ± 0,21], [41,79 ± 0,50],
+  [], [M3], [35,16 ± 0,84], [65,21 ± 0,42], [78,83 ± 0,36], [48,41 ± 0,31],
+  [Group], [M2-A], [29,93 ± 0,36], [55,96 ± 0,21], [68,73 ± 0,42], [40,77 ± 0,34],
+  [], [M2-B], [29,32 ± 0,21], [55,47 ± 0,97], [71,05 ± 1,38], [41,26 ± 0,29],
+  [], [M2-C], [30,66 ± 1,26], [55,72 ± 1,17], [70,44 ± 0,63], [41,96 ± 0,64],
+  [], [M3], [38,93 ± 0,84], [69,22 ± 0,42], [80,66 ± 0,63], [52,16 ± 0,44],
+  [Random], [M2-A], [34,55 ± 0,21], [56,81 ± 1,28], [67,03 ± 0,42], [43,76 ± 0,05],
+  [], [M2-B], [29,56 ± 1,67], [56,08 ± 2,43], [68,98 ± 0,36], [40,99 ± 1,17],
+  [], [M2-C], [34,79 ± 0,56], [56,33 ± 0,42], [68,73 ± 0,42], [44,28 ± 0,32],
+  [], [M3], [39,54 ± 0,84], [65,69 ± 0,00], [76,76 ± 0,84], [50,53 ± 0,74],
 )
+#keterangan[Baris: skenario split × model. Kolom: Recall\@1/5/10 dan mAP\@10, satuan persen, mean ± SD.]
 
 = Random split versus grouped split
 
-Kelompokkan menurut kategori. Semua angka berasal dari eksekusi sendiri.
+Kelompokkan menurut kategori. Semua angka dari eksekusi sendiri.
 
-#table(
-  columns: (4cm, 1fr, 1fr, 1fr, 1fr), inset: 6pt,
-  [Skema], [R\@1], [R\@5], [R\@10], [mAP\@10],
+#tabel-terisi(
+  ([Skema split], [R\@1], [R\@5], [R\@10], [mAP\@10]),
+  lebar: (4cm, 1fr, 1fr, 1fr, 1fr),
   [Random], [39,54 ± 0,84], [65,69 ± 0,00], [76,76 ± 0,84], [50,53 ± 0,74],
   [Group], [38,93 ± 0,84], [69,22 ± 0,42], [80,66 ± 0,63], [52,16 ± 0,44],
 )
+#keterangan[Baris: random split, grouped split. Angka M3, arah teks ID → gambar, mean ± SD dalam persen.
+Selisih R\@1 random -- group = +0,61; selisih mAP\@10 = --1,63 (poin persen).]
 
-Group memberi R\@1 sedikit lebih rendah dan mAP lebih tinggi daripada random untuk M3. Group lebih ketat karena kategori val tidak muncul di train; hasilnya lebih informatif untuk menguji perpindahan kategori, tetapi tidak identik dengan generalisasi ke semua gambar baru.
+Pada random split, kategori val juga muncul di train dan 3 kandidat caption mirip melintasi split, sehingga
+val sedikit "mudah". Group split lebih ketat karena kategori val tidak pernah dilihat saat pelatihan; akibatnya
+R\@1 turun tipis (39,54 → 38,93), tetapi R\@5, R\@10, dan mAP\@10 justru naik. Untuk mengukur generalisasi ke
+kategori yang benar-benar baru, angka group split yang lebih jujur; angka random split tetap dilaporkan karena
+mewakili kondisi penyebaran data yang sebenarnya.
 
 = Pemeriksaan leakage akhir
 
@@ -65,7 +121,16 @@ Group memberi R\@1 sedikit lebih rendah dan mAP lebih tinggi daripada random unt
   [Tidak ada penyetelan yang melihat _val_ atau _test_.],
 )
 
-Audit pHash train--val menghasilkan 0 kandidat. Caption TF-IDF mirip (ambang cosine ≥ 0,90) berjumlah 2 pasangan pada default, 0 pada group, dan 3 pada random. Audit test menemukan 5 kandidat pHash; semuanya hanya kandidat, bukan bukti duplikasi. Tidak ada tuning menggunakan test.
+Temuan audit (leakage_audit.json):
+
+- Gambar (pHash, ambang Hamming ≤ 4): 0 kandidat antara train dan val pada semua skenario. Terhadap test
+  ditemukan 5 kandidat (Hamming 0--4); dua di antaranya identik sempurna (t0063 ↔ svl_144923955,
+  t0221 ↔ svl_144923956). Kandidat dilaporkan apa adanya dan tidak ada data yang diubah setelah melihat test.
+- Caption (TF-IDF cosine ≥ 0,90): 22 pasangan kandidat di pool. Yang melintasi split: 2 pasangan pada
+  default, 0 pada group, 3 pada random (tercatat per skenario di leakage_candidate_pairs.csv).
+- Penyetelan: pemilihan model dan seed (M3, default, seed 42) ditetapkan dari skor validasi sebelum test
+  dibuka; tidak ada eksperimen yang menggunakan val berulang untuk tuning setelah akhir M3, dan tidak ada
+  yang melihat test.
 
 = Pengajuan prediksi test
 
@@ -74,11 +139,16 @@ Audit pHash train--val menghasilkan 0 kandidat. Caption TF-IDF mirip (ambang cos
 ]
 
 #checklist(
-  [`hasil_test_kelompok_NN.csv` mengikuti format: arah, query_id, rank, hasil_id.],
+  [hasil_test_kelompok_07.csv mengikuti format: arah, query_id, rank, hasil_id dengan arah teks_ID->gambar.],
   [Prediksi dibuat oleh model yang sama dengan yang dilaporkan, tanpa melihat _test set_ untuk penyetelan.],
   [Skrip yang menghasilkan berkas itu ikut dikumpulkan dan dapat dijalankan ulang.],
 )
 
-Berkas pengajuan berisi ranking top-10 dari M3, skenario default, seed 42. Ground truth test tidak tersedia, sehingga pemilihan ini ditetapkan sebelum evaluasi test dan tidak berdasarkan skor test.
+Berkas pengajuan berisi ranking top-10 (1.810 baris untuk 181 kueri) dari M3, skenario default, seed 42.
+Berkas hasil_test_kelompok_07.csv identik dengan predictions/M3_default_seed42.csv (sha256
+734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968) dan tercatat beserta sha256-nya di
+test_status.csv. Ground truth test tidak tersedia, sehingga pemilihan model ini ditetapkan sebelum evaluasi
+test berdasarkan skor validasi, bukan skor test. Skrip reproduksi (peran 2) dibekukan bersama manifest
+eksekusi agar Dosen Pengampu dapat menjalankannya ulang.
 
 #atribusi-data

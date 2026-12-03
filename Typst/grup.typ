@@ -4,7 +4,7 @@
 //  Peran (1–5) dikunci pada M0; lihat tabel peran di instruksi M0.
 // =============================================================
 #let grup = (
-  nomor: "NN",
+  nomor: "07",
   nama: "Nama kelompok",
   anggota: (
     (nama: "Nama lengkap", nim: "NIM", peran: 1),
