@@ -150,16 +150,19 @@ Temuan audit:
 ]
 
 #checklist(
-  [hasil_test_kelompok_07.csv mengikuti format: arah, query_id, rank, hasil_id dengan arah teks_ID->gambar.],
+  [hasil_test_kelompok_07.csv mengikuti format: varian, arah, query_id, rank, hasil_id dengan arah teks_ID->gambar.],
   [Prediksi dibuat oleh model yang sama dengan yang dilaporkan, tanpa melihat _test set_ untuk penyetelan.],
   [Skrip yang menghasilkan berkas itu ikut dikumpulkan dan dapat dijalankan ulang.],
 )
 
-Berkas pengajuan berisi ranking top-10 (1.810 baris untuk 181 kueri) dari M3 dengan skenario
-default dan seed 42. Checksum sha256 berkas pengajuan adalah
-734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968 dan tercatat pada catatan
-status pengajuan. Ground truth test tidak tersedia, sehingga pemilihan
-model ditetapkan sebelum evaluasi test berdasarkan skor validasi, bukan skor test. Skrip
+Berkas pengajuan memuat ranking top-10 untuk seluruh 12 kombinasi varian dan skenario
+(M2-A, M2-B, M2-C, dan M3 pada skenario default, group, dan random dengan seed 42), sehingga
+terdapat 21.720 baris untuk 181 kueri per kombinasi dan kolom varian menandai asal tiap prediksi.
+Prediksi utama kelompok adalah M3 dengan skenario default dan seed 42, sesuai pemilihan model pada
+skor validasi. Checksum sha256 berkas pengajuan adalah
+6ed7c06a2eb442d65d92183f73948be33a896aa9df728e6e24f5a76e40ee72e5 dan tercatat pada catatan
+status pengajuan. Ground truth test tidak tersedia, sehingga metrik test tidak dapat dihitung
+oleh kelompok dan tidak ada penyetelan yang dilakukan terhadap test. Skrip
 reproduksi (peran 2) dibekukan bersama manifest eksekusi agar Dosen Pengampu dapat
 menjalankannya ulang.
 
