@@ -1,0 +1,938 @@
+{
+  "reason": "Group M4 artifacts by responsibility; numerical outputs and checkpoints unchanged",
+  "files": [
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/audit.log",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/audit.log",
+      "sha256": "e39cbbbd1223336fe23f0bff23912bde70c448e020f9f03eee534d46550c925c",
+      "sha256_after_migration": "e39cbbbd1223336fe23f0bff23912bde70c448e020f9f03eee534d46550c925c"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoint_reproduction.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/checkpoint_reproduction.csv",
+      "sha256": "8a0b07a2161305ba8121138d0340d2b03bd542dec0f105a77a2839af201a43a3",
+      "sha256_after_migration": "8a0b07a2161305ba8121138d0340d2b03bd542dec0f105a77a2839af201a43a3"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_default_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_default_seed123.pt",
+      "sha256": "84334824f5332e3685d204f5de89a1ba975ce01e591447523653e272dcb248c0",
+      "sha256_after_migration": "84334824f5332e3685d204f5de89a1ba975ce01e591447523653e272dcb248c0"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_default_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_default_seed42.pt",
+      "sha256": "9336ea20c6b73b3f2312938b5fa4823f7d63cd6c9b026dd46e7a1ce7ba619d33",
+      "sha256_after_migration": "9336ea20c6b73b3f2312938b5fa4823f7d63cd6c9b026dd46e7a1ce7ba619d33"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_default_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_default_seed7.pt",
+      "sha256": "73de10c459c49c0867a7ae3518507b39818282ac8772a05eed0f074bee612bc1",
+      "sha256_after_migration": "73de10c459c49c0867a7ae3518507b39818282ac8772a05eed0f074bee612bc1"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_group_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_group_seed123.pt",
+      "sha256": "e0ef321628ba9334415f8e291831b62d9011048eb1674624b86d18c1d48a68b7",
+      "sha256_after_migration": "e0ef321628ba9334415f8e291831b62d9011048eb1674624b86d18c1d48a68b7"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_group_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_group_seed42.pt",
+      "sha256": "6f033294744594b0727be68a4727adfaf3a7f2b108500cbdb2b1af1a41d67fbd",
+      "sha256_after_migration": "6f033294744594b0727be68a4727adfaf3a7f2b108500cbdb2b1af1a41d67fbd"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_group_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_group_seed7.pt",
+      "sha256": "b6d899e59e59b481d4712dca2ab48a9117e5a67980e06b8314ed525e12209770",
+      "sha256_after_migration": "b6d899e59e59b481d4712dca2ab48a9117e5a67980e06b8314ed525e12209770"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_random_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_random_seed123.pt",
+      "sha256": "1f03c4de23f59f1939587678b8537a71d5ff7bfcea6d3b1e8a5276329b34fb04",
+      "sha256_after_migration": "1f03c4de23f59f1939587678b8537a71d5ff7bfcea6d3b1e8a5276329b34fb04"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_random_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_random_seed42.pt",
+      "sha256": "a9d48195b9dd18aa2cd0840859f1e61919817fad051b3de06290853814220a37",
+      "sha256_after_migration": "a9d48195b9dd18aa2cd0840859f1e61919817fad051b3de06290853814220a37"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_A_random_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_A_random_seed7.pt",
+      "sha256": "fea77d20535d1981922842d02531c26e7fa1f8d99ad7ad1faa3704e92dfaf134",
+      "sha256_after_migration": "fea77d20535d1981922842d02531c26e7fa1f8d99ad7ad1faa3704e92dfaf134"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_default_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_default_seed123.pt",
+      "sha256": "52697178686e3f90a7a459299a68cf8a2a234cb59fb83b5945d3a2f5a0f0f490",
+      "sha256_after_migration": "52697178686e3f90a7a459299a68cf8a2a234cb59fb83b5945d3a2f5a0f0f490"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_default_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_default_seed42.pt",
+      "sha256": "f0a41c1c17001ce21b91789ab40b221896238c65033c0ee3b0afc8daf6f32476",
+      "sha256_after_migration": "f0a41c1c17001ce21b91789ab40b221896238c65033c0ee3b0afc8daf6f32476"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_default_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_default_seed7.pt",
+      "sha256": "8b6e376fa5c68fb675887df9553c2c825f76a7c523c7884595196d01b2ed6e93",
+      "sha256_after_migration": "8b6e376fa5c68fb675887df9553c2c825f76a7c523c7884595196d01b2ed6e93"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_group_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_group_seed123.pt",
+      "sha256": "70081eda136f67a19d1171c3bd97cda7f4727a3782f4266878236abc88d530aa",
+      "sha256_after_migration": "70081eda136f67a19d1171c3bd97cda7f4727a3782f4266878236abc88d530aa"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_group_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_group_seed42.pt",
+      "sha256": "19c6a85703bca65b29c7b28adb0636fd97caf76870ed12750923b4007a6cde18",
+      "sha256_after_migration": "19c6a85703bca65b29c7b28adb0636fd97caf76870ed12750923b4007a6cde18"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_group_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_group_seed7.pt",
+      "sha256": "51969a7d47f540329623c41ee0802278e0c9d97aec8dd33b6250f376f10244f6",
+      "sha256_after_migration": "51969a7d47f540329623c41ee0802278e0c9d97aec8dd33b6250f376f10244f6"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_random_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_random_seed123.pt",
+      "sha256": "832bd6a73d32c7725dd2196129f4f1ab5773739d0ac7b1aa1ca0e025fdfb59d5",
+      "sha256_after_migration": "832bd6a73d32c7725dd2196129f4f1ab5773739d0ac7b1aa1ca0e025fdfb59d5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_random_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_random_seed42.pt",
+      "sha256": "212215f202a4657070194e5240c67e982fdfc2d3f3f38ad875be7397d9c99cda",
+      "sha256_after_migration": "212215f202a4657070194e5240c67e982fdfc2d3f3f38ad875be7397d9c99cda"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_B_random_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_B_random_seed7.pt",
+      "sha256": "a2d07a287cd0cab31b22ab66d87c5111c3bbcae982e8f045d79d91d9ca6daa69",
+      "sha256_after_migration": "a2d07a287cd0cab31b22ab66d87c5111c3bbcae982e8f045d79d91d9ca6daa69"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_default_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_default_seed123.pt",
+      "sha256": "1eae3d139353ec2f63a51a84989e2fafd65de2b149bec898431fa7cce3f9e552",
+      "sha256_after_migration": "1eae3d139353ec2f63a51a84989e2fafd65de2b149bec898431fa7cce3f9e552"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_default_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_default_seed42.pt",
+      "sha256": "feb4f1a3950f4f3496c2fdeb8854e2f5104b49089110c91f8c717544666e4578",
+      "sha256_after_migration": "feb4f1a3950f4f3496c2fdeb8854e2f5104b49089110c91f8c717544666e4578"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_default_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_default_seed7.pt",
+      "sha256": "acbd476d8bb8848f91345c89d15b8fc31abab60d5039561aa1e118d10412cdec",
+      "sha256_after_migration": "acbd476d8bb8848f91345c89d15b8fc31abab60d5039561aa1e118d10412cdec"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_group_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_group_seed123.pt",
+      "sha256": "065c9801e0cc8bd0f6fe83f1697161d5285173b6c0a7f3423473fe87f08d617e",
+      "sha256_after_migration": "065c9801e0cc8bd0f6fe83f1697161d5285173b6c0a7f3423473fe87f08d617e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_group_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_group_seed42.pt",
+      "sha256": "b39b331fbd617e0e530e160a3cdf9104966c3c97294a5ebceddd2d47bdebf65b",
+      "sha256_after_migration": "b39b331fbd617e0e530e160a3cdf9104966c3c97294a5ebceddd2d47bdebf65b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_group_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_group_seed7.pt",
+      "sha256": "bf5047ed91ccf33bebd5e1e70a3485e68258ec0804b00d97aee9d33a175ce690",
+      "sha256_after_migration": "bf5047ed91ccf33bebd5e1e70a3485e68258ec0804b00d97aee9d33a175ce690"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_random_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_random_seed123.pt",
+      "sha256": "003b139a24a6c0278478aaed7147af36204b9d9c8e00546d8b8b04d85b90478e",
+      "sha256_after_migration": "003b139a24a6c0278478aaed7147af36204b9d9c8e00546d8b8b04d85b90478e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_random_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_random_seed42.pt",
+      "sha256": "0ed4182c34621fe3c6ced57978dec1c28ba5c2b42354d6a9bf8d33df3fa54ca5",
+      "sha256_after_migration": "0ed4182c34621fe3c6ced57978dec1c28ba5c2b42354d6a9bf8d33df3fa54ca5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M2_C_random_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M2_C_random_seed7.pt",
+      "sha256": "fd4a6153b76da1c52db5592705c11b630f4e8d62f320639239daafdb45d0c159",
+      "sha256_after_migration": "fd4a6153b76da1c52db5592705c11b630f4e8d62f320639239daafdb45d0c159"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_default_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_default_seed123.pt",
+      "sha256": "74a8634d5c6342839de5eb1e7a2abb3a89bf82ac4277920d9e6085f4df89e744",
+      "sha256_after_migration": "74a8634d5c6342839de5eb1e7a2abb3a89bf82ac4277920d9e6085f4df89e744"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_default_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_default_seed42.pt",
+      "sha256": "b673e5ae5512793fc41707f410e1218778e9493a8448cdd27d520d0321b4d265",
+      "sha256_after_migration": "b673e5ae5512793fc41707f410e1218778e9493a8448cdd27d520d0321b4d265"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_default_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_default_seed7.pt",
+      "sha256": "e050bcaa12a0d2e64930e776529b953e271b579efbbce65ddee23042779d8d58",
+      "sha256_after_migration": "e050bcaa12a0d2e64930e776529b953e271b579efbbce65ddee23042779d8d58"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_group_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_group_seed123.pt",
+      "sha256": "25311cef8ace9b5a3abfe200ddf6131e69929adcde992b12b10ed10edef252f8",
+      "sha256_after_migration": "25311cef8ace9b5a3abfe200ddf6131e69929adcde992b12b10ed10edef252f8"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_group_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_group_seed42.pt",
+      "sha256": "9771c48e37b2512b310a4c7710705b16ceed5b6807c04ffcb9ad8a827c9e3584",
+      "sha256_after_migration": "9771c48e37b2512b310a4c7710705b16ceed5b6807c04ffcb9ad8a827c9e3584"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_group_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_group_seed7.pt",
+      "sha256": "07e0aebe41711531c71d2b84da132062c84528368e38612523143aac43700808",
+      "sha256_after_migration": "07e0aebe41711531c71d2b84da132062c84528368e38612523143aac43700808"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_random_seed123.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_random_seed123.pt",
+      "sha256": "71a1dcb6688376103cf493f1fa3d88708c32c4846cb3bfd5a09e57cdd46f413b",
+      "sha256_after_migration": "71a1dcb6688376103cf493f1fa3d88708c32c4846cb3bfd5a09e57cdd46f413b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_random_seed42.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_random_seed42.pt",
+      "sha256": "4ac15b45d42e202e29d51185ad16c054239dbbdb3e3548b2481be57d422f88e7",
+      "sha256_after_migration": "4ac15b45d42e202e29d51185ad16c054239dbbdb3e3548b2481be57d422f88e7"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/checkpoints/M3_random_seed7.pt",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_random_seed7.pt",
+      "sha256": "28cfc6ab04280df1b20e1cb84e215352d42d22274a2aabd4c94eb0bc7882a6ce",
+      "sha256_after_migration": "28cfc6ab04280df1b20e1cb84e215352d42d22274a2aabd4c94eb0bc7882a6ce"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/execution.log",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/execution.log",
+      "sha256": "2ffeb1b0e43690bbc66df40a0ecc39a79d626807e7488eb3166a9e7fcf2236a5",
+      "sha256_after_migration": "2ffeb1b0e43690bbc66df40a0ecc39a79d626807e7488eb3166a9e7fcf2236a5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/features.npz",
+      "new_path": "M4/02_Baseline_dan_Pipeline/outputs/features.npz",
+      "sha256": "736051727d5d952c82183de3fc6c48e1a6f39d7ec72f5e20a214c8940c3fe499",
+      "sha256_after_migration": "736051727d5d952c82183de3fc6c48e1a6f39d7ec72f5e20a214c8940c3fe499"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/features_manifest.json",
+      "new_path": "M4/02_Baseline_dan_Pipeline/outputs/features_manifest.json",
+      "sha256": "9096681940c3292cd34ae6c824efc45eb60031cd11bd36c61c64b1696be5e5ae",
+      "sha256_after_migration": "9096681940c3292cd34ae6c824efc45eb60031cd11bd36c61c64b1696be5e5ae"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/frozen_best_configs.json",
+      "new_path": "M4/02_Baseline_dan_Pipeline/outputs/frozen_best_configs.json",
+      "sha256": "70ba42f4d91aa273a1387b8ce94f9252f96d22f6e8d216be079979b6c226f23a",
+      "sha256_after_migration": "70ba42f4d91aa273a1387b8ce94f9252f96d22f6e8d216be079979b6c226f23a"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/historical_metrics.csv",
+      "new_path": "M4/02_Baseline_dan_Pipeline/outputs/historical_metrics.csv",
+      "sha256": "b9a50a932818015a1c59a6ffe788659941bac5969a491e1913e41696d45e9d02",
+      "sha256_after_migration": "b9a50a932818015a1c59a6ffe788659941bac5969a491e1913e41696d45e9d02"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/image_fingerprints.csv",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/image_fingerprints.csv",
+      "sha256": "9e6a692a6dda1147223d6c6635e30f70aaf97d901121152a9cab3d1193d9bc8f",
+      "sha256_after_migration": "9e6a692a6dda1147223d6c6635e30f70aaf97d901121152a9cab3d1193d9bc8f"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/leakage_audit.json",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/leakage_audit.json",
+      "sha256": "09a6002658f77d06e2736c08d7be420e67cd4bffab9b9b207d28f529e4407024",
+      "sha256_after_migration": "09a6002658f77d06e2736c08d7be420e67cd4bffab9b9b207d28f529e4407024"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/leakage_candidate_pairs.csv",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/leakage_candidate_pairs.csv",
+      "sha256": "9e32d42a8302479123817b60162c8029b6e419a355671fb0acfa5d6c957525ac",
+      "sha256_after_migration": "9e32d42a8302479123817b60162c8029b6e419a355671fb0acfa5d6c957525ac"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/metrics_all_seeds.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/metrics_all_seeds.csv",
+      "sha256": "88e253200588d9ce36ce1be0adc711bdc81c6a2f99098c34f854942ef8a4b8d8",
+      "sha256_after_migration": "88e253200588d9ce36ce1be0adc711bdc81c6a2f99098c34f854942ef8a4b8d8"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/metrics_summary.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/metrics_summary.csv",
+      "sha256": "af899383612d79be034092786d494506d3802f443ff5a9e0ae5e0562e9f23fe1",
+      "sha256_after_migration": "af899383612d79be034092786d494506d3802f443ff5a9e0ae5e0562e9f23fe1"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/per_category_metrics.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/per_category_metrics.csv",
+      "sha256": "d7248d3beff414d61a428584c955aaad366af179afd7f0546d9cad44afb71d95",
+      "sha256_after_migration": "d7248d3beff414d61a428584c955aaad366af179afd7f0546d9cad44afb71d95"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed123.csv",
+      "sha256": "46da474efda7184228fb3f08c92a5d38c1d3cba5b6519a6c7f03a37a4d8cafac",
+      "sha256_after_migration": "46da474efda7184228fb3f08c92a5d38c1d3cba5b6519a6c7f03a37a4d8cafac"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed123.npz",
+      "sha256": "35aa75d0a0f65960c8aa93c58bf8388cfa77d92f11049f16635559ea855a9178",
+      "sha256_after_migration": "35aa75d0a0f65960c8aa93c58bf8388cfa77d92f11049f16635559ea855a9178"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed42.csv",
+      "sha256": "7df6246488de3ff2f125e20f1615a85f1703d3485094598368fb27ced4ca30e5",
+      "sha256_after_migration": "7df6246488de3ff2f125e20f1615a85f1703d3485094598368fb27ced4ca30e5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed42.npz",
+      "sha256": "ff741e2797da4e512493ca77d306aa2806462d489a4ec4146d35d699e0743d31",
+      "sha256_after_migration": "ff741e2797da4e512493ca77d306aa2806462d489a4ec4146d35d699e0743d31"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed7.csv",
+      "sha256": "f01a9521783a1564f6f16dc097085f60d3b08b07a1e7241bba6bb330fd6f480a",
+      "sha256_after_migration": "f01a9521783a1564f6f16dc097085f60d3b08b07a1e7241bba6bb330fd6f480a"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_default_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_default_seed7.npz",
+      "sha256": "0df3a5640e6090d5fa99a52f85e3f9401531186441b19695db191331c07b33ec",
+      "sha256_after_migration": "0df3a5640e6090d5fa99a52f85e3f9401531186441b19695db191331c07b33ec"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed123.csv",
+      "sha256": "3001e7d8f647662af7a81021876781ce9aa7bc035e664c9ef85fc949711f81ce",
+      "sha256_after_migration": "3001e7d8f647662af7a81021876781ce9aa7bc035e664c9ef85fc949711f81ce"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed123.npz",
+      "sha256": "cc66a01d10ba9cc8e75d8ab5b7a2fecfdd35a22d139488ceb467b87829b777ab",
+      "sha256_after_migration": "cc66a01d10ba9cc8e75d8ab5b7a2fecfdd35a22d139488ceb467b87829b777ab"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed42.csv",
+      "sha256": "d5973dfe6faf308c8b645da18d305abc23b3987e4a335c33799ca9ccfc09422d",
+      "sha256_after_migration": "d5973dfe6faf308c8b645da18d305abc23b3987e4a335c33799ca9ccfc09422d"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed42.npz",
+      "sha256": "44412d2999f59b8b2cf34636ff9d69f1c9183126fcfa80c21635f925662340e1",
+      "sha256_after_migration": "44412d2999f59b8b2cf34636ff9d69f1c9183126fcfa80c21635f925662340e1"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed7.csv",
+      "sha256": "90584db72788fdad7a3bd8a57e1f53e97db677008685ac180af41b5686bcbd51",
+      "sha256_after_migration": "90584db72788fdad7a3bd8a57e1f53e97db677008685ac180af41b5686bcbd51"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_group_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_group_seed7.npz",
+      "sha256": "b1028d9d74a477609ea179d33c493acda4f8784ca83cbece64c7449278d7fef2",
+      "sha256_after_migration": "b1028d9d74a477609ea179d33c493acda4f8784ca83cbece64c7449278d7fef2"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed123.csv",
+      "sha256": "c7f85e52cc25fc06030e88ce61ed436a921f85ec23c7978caf43ef50234257b8",
+      "sha256_after_migration": "c7f85e52cc25fc06030e88ce61ed436a921f85ec23c7978caf43ef50234257b8"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed123.npz",
+      "sha256": "b4d8fd0fee9fbef698ee2ce80fd20c9dcd06a2008422b9ce98e244b663bdf909",
+      "sha256_after_migration": "b4d8fd0fee9fbef698ee2ce80fd20c9dcd06a2008422b9ce98e244b663bdf909"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed42.csv",
+      "sha256": "b6bf219a94ea0f2b568bd1d35018afd3a455098529059b57ea4a0e57bcbda449",
+      "sha256_after_migration": "b6bf219a94ea0f2b568bd1d35018afd3a455098529059b57ea4a0e57bcbda449"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed42.npz",
+      "sha256": "9cf74fb7970ad9f8db2c136562a91616f376552cc5e1e53eb02c788b127c3321",
+      "sha256_after_migration": "9cf74fb7970ad9f8db2c136562a91616f376552cc5e1e53eb02c788b127c3321"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed7.csv",
+      "sha256": "fe86625d73c66ba63a6e76a66ec3851015304398b8027a9058fffbceef8c27ba",
+      "sha256_after_migration": "fe86625d73c66ba63a6e76a66ec3851015304398b8027a9058fffbceef8c27ba"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_original_checkpoint_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_original_checkpoint_seed7.npz",
+      "sha256": "3ac453bfed6a147f5eac54c6de95a6b067d3c2087b73cbde09ff3cb4056baa34",
+      "sha256_after_migration": "3ac453bfed6a147f5eac54c6de95a6b067d3c2087b73cbde09ff3cb4056baa34"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed123.csv",
+      "sha256": "a00ac9f6b8f575ab3c34ba24daf1da8bc3f18769f50655c6076f7ffb54dc8ebe",
+      "sha256_after_migration": "a00ac9f6b8f575ab3c34ba24daf1da8bc3f18769f50655c6076f7ffb54dc8ebe"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed123.npz",
+      "sha256": "ea5c9629424fc883d69c5bd2e3de333dab839047bfcbbb2d559bf99de5a251ff",
+      "sha256_after_migration": "ea5c9629424fc883d69c5bd2e3de333dab839047bfcbbb2d559bf99de5a251ff"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed42.csv",
+      "sha256": "eec55a087012406e2e7e4c484323bda2c03d68560433b101ab091796d3654618",
+      "sha256_after_migration": "eec55a087012406e2e7e4c484323bda2c03d68560433b101ab091796d3654618"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed42.npz",
+      "sha256": "f985349837cc6e913d250f8d14fb933c11d4e7e040e7cd61078235617b8d036e",
+      "sha256_after_migration": "f985349837cc6e913d250f8d14fb933c11d4e7e040e7cd61078235617b8d036e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed7.csv",
+      "sha256": "7e7bd73649a7a64a5f2742a54b6c6cef1c1df68dcbfda7ad51f188f96a555912",
+      "sha256_after_migration": "7e7bd73649a7a64a5f2742a54b6c6cef1c1df68dcbfda7ad51f188f96a555912"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_A_random_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_A_random_seed7.npz",
+      "sha256": "2e1c0965eb2bfe855ad3ebbe3bf4b8faa47b3f94fc16d190f37fd7843cc1a0e0",
+      "sha256_after_migration": "2e1c0965eb2bfe855ad3ebbe3bf4b8faa47b3f94fc16d190f37fd7843cc1a0e0"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed123.csv",
+      "sha256": "d83392bdc374675d939b82e6842c46ea5aebff73b32e7c29496f9ee10c917aa5",
+      "sha256_after_migration": "d83392bdc374675d939b82e6842c46ea5aebff73b32e7c29496f9ee10c917aa5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed123.npz",
+      "sha256": "fd8bcb55c277cbb69bf565467dd9987a06aefac8cfe642d98c6247f6320831b3",
+      "sha256_after_migration": "fd8bcb55c277cbb69bf565467dd9987a06aefac8cfe642d98c6247f6320831b3"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed42.csv",
+      "sha256": "c81e6b147e57ace37e892c4ae013f0485702f6495946f471d91386e13850a8b6",
+      "sha256_after_migration": "c81e6b147e57ace37e892c4ae013f0485702f6495946f471d91386e13850a8b6"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed42.npz",
+      "sha256": "b767a4b6b886e3435ae4a7b84864ea6473ee7385a34e04e52da47225965f3904",
+      "sha256_after_migration": "b767a4b6b886e3435ae4a7b84864ea6473ee7385a34e04e52da47225965f3904"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed7.csv",
+      "sha256": "604d7771e485e38132d3a8d232211f09f0fab513c3ab07f175cdf774d26ab7b7",
+      "sha256_after_migration": "604d7771e485e38132d3a8d232211f09f0fab513c3ab07f175cdf774d26ab7b7"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_default_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_default_seed7.npz",
+      "sha256": "3ebe2cbdf71e7fc1f1c37c27dcb6978f0d4c769e466e4af4dcc474b978109e4f",
+      "sha256_after_migration": "3ebe2cbdf71e7fc1f1c37c27dcb6978f0d4c769e466e4af4dcc474b978109e4f"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed123.csv",
+      "sha256": "b745e7f5adb08a17d4fe260ab2715b85d86fcd83126abef7709aa0eb311a74dd",
+      "sha256_after_migration": "b745e7f5adb08a17d4fe260ab2715b85d86fcd83126abef7709aa0eb311a74dd"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed123.npz",
+      "sha256": "ff4edb6fa75575540c7646ff893c2aab9037fcd9539a32864d79cedbd333c230",
+      "sha256_after_migration": "ff4edb6fa75575540c7646ff893c2aab9037fcd9539a32864d79cedbd333c230"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed42.csv",
+      "sha256": "77d201eb36a3157adc4d96a2b65fa5d60956bd46f4960e47e3f3b9c7f9d1398f",
+      "sha256_after_migration": "77d201eb36a3157adc4d96a2b65fa5d60956bd46f4960e47e3f3b9c7f9d1398f"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed42.npz",
+      "sha256": "1468b11ad40ef745949743f358ca8b83aae5ed22e9e3e5b07938b3d1f99c2042",
+      "sha256_after_migration": "1468b11ad40ef745949743f358ca8b83aae5ed22e9e3e5b07938b3d1f99c2042"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed7.csv",
+      "sha256": "36b258cb3be68a4494ae4fc1584015d44c9aa53bcc3568d0b6b7ed767690ac27",
+      "sha256_after_migration": "36b258cb3be68a4494ae4fc1584015d44c9aa53bcc3568d0b6b7ed767690ac27"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_group_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_group_seed7.npz",
+      "sha256": "686befd81ed35cb27e3909265c2809561753eca5e0bac2244ca7fc5f1d3fc61e",
+      "sha256_after_migration": "686befd81ed35cb27e3909265c2809561753eca5e0bac2244ca7fc5f1d3fc61e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed123.csv",
+      "sha256": "e20c70b815df6fe3ca3c002fd99d078da45fb7868990823a02cdaada7adabfa9",
+      "sha256_after_migration": "e20c70b815df6fe3ca3c002fd99d078da45fb7868990823a02cdaada7adabfa9"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed123.npz",
+      "sha256": "6e240faa087c43e960126f43895f3b24562ea4ab40a45acb053021383db11dfb",
+      "sha256_after_migration": "6e240faa087c43e960126f43895f3b24562ea4ab40a45acb053021383db11dfb"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed42.csv",
+      "sha256": "7794e6263dc4c3eef24210008699dcd476eed75b84cde3f568396ecda9d47f12",
+      "sha256_after_migration": "7794e6263dc4c3eef24210008699dcd476eed75b84cde3f568396ecda9d47f12"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed42.npz",
+      "sha256": "30af35a58dbbbd10975a554a64feca038e95cd6752356ca0e32b125aa1d2d2cf",
+      "sha256_after_migration": "30af35a58dbbbd10975a554a64feca038e95cd6752356ca0e32b125aa1d2d2cf"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed7.csv",
+      "sha256": "c7802719f5dfabc29844ce0ce919089df2a6af2c3d2df411d02ce367d22eab85",
+      "sha256_after_migration": "c7802719f5dfabc29844ce0ce919089df2a6af2c3d2df411d02ce367d22eab85"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_original_checkpoint_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_original_checkpoint_seed7.npz",
+      "sha256": "24b6d9f4329ca616d3a22d2403bd80e9e8cd9d729dce259ba0782c71b58f20e0",
+      "sha256_after_migration": "24b6d9f4329ca616d3a22d2403bd80e9e8cd9d729dce259ba0782c71b58f20e0"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed123.csv",
+      "sha256": "7776001349a4e9973bb84d7d64727889440ea1ee2c44283554d9162f1d849730",
+      "sha256_after_migration": "7776001349a4e9973bb84d7d64727889440ea1ee2c44283554d9162f1d849730"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed123.npz",
+      "sha256": "f6f52d706761563f1fc911969a7fe5c5919c191c25a98e6850fb0511cb14ca68",
+      "sha256_after_migration": "f6f52d706761563f1fc911969a7fe5c5919c191c25a98e6850fb0511cb14ca68"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed42.csv",
+      "sha256": "506f51204b45afaffd2682ed187f1bdc297de27be972491c6a430605fdaa15bf",
+      "sha256_after_migration": "506f51204b45afaffd2682ed187f1bdc297de27be972491c6a430605fdaa15bf"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed42.npz",
+      "sha256": "0990705e00946775dc32263f934dc3a5f737dd7296cc33a9a99e5d2411d4d038",
+      "sha256_after_migration": "0990705e00946775dc32263f934dc3a5f737dd7296cc33a9a99e5d2411d4d038"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed7.csv",
+      "sha256": "683f767122cd8c758d12a55bbdba9fa6029b96ecc06178631675750f9fb65eb9",
+      "sha256_after_migration": "683f767122cd8c758d12a55bbdba9fa6029b96ecc06178631675750f9fb65eb9"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_B_random_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_B_random_seed7.npz",
+      "sha256": "436945385ad8fb5deb76ede8d2947b4fcb8d86858d562b3d03cfdefba15c2f71",
+      "sha256_after_migration": "436945385ad8fb5deb76ede8d2947b4fcb8d86858d562b3d03cfdefba15c2f71"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed123.csv",
+      "sha256": "1ec21a5c2a2d31f4c3e4d5d93867c510676efa28707a0747e2f9189d7883feea",
+      "sha256_after_migration": "1ec21a5c2a2d31f4c3e4d5d93867c510676efa28707a0747e2f9189d7883feea"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed123.npz",
+      "sha256": "2edd33a82f555b1f46626b048868bd9ef6ebd237f8841242b06a622c994147d3",
+      "sha256_after_migration": "2edd33a82f555b1f46626b048868bd9ef6ebd237f8841242b06a622c994147d3"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed42.csv",
+      "sha256": "008abda3b9a55f816c803c6631954e143b5242e57c36dba7be896ca07f3bcce7",
+      "sha256_after_migration": "008abda3b9a55f816c803c6631954e143b5242e57c36dba7be896ca07f3bcce7"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed42.npz",
+      "sha256": "a2ceb51f788cd6ddeb63f98fd1ddb8a4e74e84acc6d89e7d237ada33172dbc14",
+      "sha256_after_migration": "a2ceb51f788cd6ddeb63f98fd1ddb8a4e74e84acc6d89e7d237ada33172dbc14"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed7.csv",
+      "sha256": "40f9e24e17a453782438becc4f748e6b2016a187d2be9063e71aacb13c4419d6",
+      "sha256_after_migration": "40f9e24e17a453782438becc4f748e6b2016a187d2be9063e71aacb13c4419d6"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_default_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_default_seed7.npz",
+      "sha256": "883623621be72fee57e01452c0a0b71120368412a35e1de4cbdb96630a15ba58",
+      "sha256_after_migration": "883623621be72fee57e01452c0a0b71120368412a35e1de4cbdb96630a15ba58"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed123.csv",
+      "sha256": "fb5ca6e7f91142f6ae7723cfe297ac13b1c5f4efe090b47f242ce9ba6bc4ec0b",
+      "sha256_after_migration": "fb5ca6e7f91142f6ae7723cfe297ac13b1c5f4efe090b47f242ce9ba6bc4ec0b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed123.npz",
+      "sha256": "e38bd2e4e4bf90aae9e2cab0049722754b83367f1c3240c5358d7bdd5cbb1642",
+      "sha256_after_migration": "e38bd2e4e4bf90aae9e2cab0049722754b83367f1c3240c5358d7bdd5cbb1642"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed42.csv",
+      "sha256": "3998a71a0d4441aceee25aa0a4ad652a87e733b253474275620e73e2194f7821",
+      "sha256_after_migration": "3998a71a0d4441aceee25aa0a4ad652a87e733b253474275620e73e2194f7821"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed42.npz",
+      "sha256": "ef4af9d6982fec5dce7fe2783715fc344b7a464d46bd15011b9f88ce8b121612",
+      "sha256_after_migration": "ef4af9d6982fec5dce7fe2783715fc344b7a464d46bd15011b9f88ce8b121612"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed7.csv",
+      "sha256": "aff4bba0c698b33799e39b2a856c665d3e36af9eec84ae3a3e09f1e43bd380c8",
+      "sha256_after_migration": "aff4bba0c698b33799e39b2a856c665d3e36af9eec84ae3a3e09f1e43bd380c8"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_group_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_group_seed7.npz",
+      "sha256": "8f12db01526504279e1655674a1b6440eb8769fd9da19b50e81b2b2d5d583bb5",
+      "sha256_after_migration": "8f12db01526504279e1655674a1b6440eb8769fd9da19b50e81b2b2d5d583bb5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed123.csv",
+      "sha256": "a936e82814eab8027004a0a2c146147cceadb5cda398b56cf5024b89f4655c40",
+      "sha256_after_migration": "a936e82814eab8027004a0a2c146147cceadb5cda398b56cf5024b89f4655c40"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed123.npz",
+      "sha256": "d53e9d53174f13dcb1341d337364a6fdf551c09ec05d837b1bdd0ade902ab50c",
+      "sha256_after_migration": "d53e9d53174f13dcb1341d337364a6fdf551c09ec05d837b1bdd0ade902ab50c"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed42.csv",
+      "sha256": "ce5e3212372bb79946850c7654ae63cdcd7110df225f47f2de51a132dbbd7e0d",
+      "sha256_after_migration": "ce5e3212372bb79946850c7654ae63cdcd7110df225f47f2de51a132dbbd7e0d"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed42.npz",
+      "sha256": "b0cfd14fc4ccac744f84983537a9f9e19f2f5854d2812a858e5309c72292883a",
+      "sha256_after_migration": "b0cfd14fc4ccac744f84983537a9f9e19f2f5854d2812a858e5309c72292883a"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed7.csv",
+      "sha256": "954454526ccaf541dfe2a91e58e3a42a915c7c5e0f869d8adb7a9ecec17a501a",
+      "sha256_after_migration": "954454526ccaf541dfe2a91e58e3a42a915c7c5e0f869d8adb7a9ecec17a501a"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_original_checkpoint_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_original_checkpoint_seed7.npz",
+      "sha256": "74bfcbd8c058fd241eea62621f302cb9ea8b7a1ef7962c601dee6beb2bef47fe",
+      "sha256_after_migration": "74bfcbd8c058fd241eea62621f302cb9ea8b7a1ef7962c601dee6beb2bef47fe"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed123.csv",
+      "sha256": "fec457d3dc67741a47581bad0aacea6f5ff34b8fc01596a8950eafa639cf8cc5",
+      "sha256_after_migration": "fec457d3dc67741a47581bad0aacea6f5ff34b8fc01596a8950eafa639cf8cc5"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed123.npz",
+      "sha256": "ba66c613a5be373beb0c6406445fc7a0624b965669906c3035db372c8a886770",
+      "sha256_after_migration": "ba66c613a5be373beb0c6406445fc7a0624b965669906c3035db372c8a886770"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed42.csv",
+      "sha256": "64280bab05dbf38763eb796b841364c014b0cc76793857da3af7842dbf7e87b4",
+      "sha256_after_migration": "64280bab05dbf38763eb796b841364c014b0cc76793857da3af7842dbf7e87b4"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed42.npz",
+      "sha256": "f36b91d8e7fe3a3f98296080da242d0b68e31c079bbf1713f50efaa359710d2e",
+      "sha256_after_migration": "f36b91d8e7fe3a3f98296080da242d0b68e31c079bbf1713f50efaa359710d2e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed7.csv",
+      "sha256": "9c6c5c17d4b777ae25e42bf2536c4cf494631b19375d783b45179ceaf8a67049",
+      "sha256_after_migration": "9c6c5c17d4b777ae25e42bf2536c4cf494631b19375d783b45179ceaf8a67049"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M2_C_random_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M2_C_random_seed7.npz",
+      "sha256": "4bdf4da53a9ca634bd75432f6b1af61659b97c6cc98d5c58ac3ec0e021f89c3e",
+      "sha256_after_migration": "4bdf4da53a9ca634bd75432f6b1af61659b97c6cc98d5c58ac3ec0e021f89c3e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed123.csv",
+      "sha256": "68a34b01b7fa09df4768d6fe2f5202d6d69d3f8597eaa559004210ae2ca0170b",
+      "sha256_after_migration": "68a34b01b7fa09df4768d6fe2f5202d6d69d3f8597eaa559004210ae2ca0170b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed123.npz",
+      "sha256": "366dc09f76e45443498460f21c442c41745bd671f2067f776c80adaeb9968ad0",
+      "sha256_after_migration": "366dc09f76e45443498460f21c442c41745bd671f2067f776c80adaeb9968ad0"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed42.csv",
+      "sha256": "734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968",
+      "sha256_after_migration": "734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed42.npz",
+      "sha256": "bf12444f16adaa5d309a068c7f8251da7d86b756fcec04a7ac291fdc87377c48",
+      "sha256_after_migration": "bf12444f16adaa5d309a068c7f8251da7d86b756fcec04a7ac291fdc87377c48"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed7.csv",
+      "sha256": "6273998197e292640954ccad7fb58434a750eb99c1d1bff3a62f4fe0daf79791",
+      "sha256_after_migration": "6273998197e292640954ccad7fb58434a750eb99c1d1bff3a62f4fe0daf79791"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_default_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_default_seed7.npz",
+      "sha256": "1d9e72fb8242f72d0eaafde4c713d42a187dd44d57d77846071c678c61e7dfc4",
+      "sha256_after_migration": "1d9e72fb8242f72d0eaafde4c713d42a187dd44d57d77846071c678c61e7dfc4"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed123.csv",
+      "sha256": "d795d3e213c3fb8c95ca4767af606115df7571c431ca0b36fc6ef21c30a51fba",
+      "sha256_after_migration": "d795d3e213c3fb8c95ca4767af606115df7571c431ca0b36fc6ef21c30a51fba"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed123.npz",
+      "sha256": "b663181210402e7c61a76435e38ec7b2a5cce13dc6d3a2055986f786943a1589",
+      "sha256_after_migration": "b663181210402e7c61a76435e38ec7b2a5cce13dc6d3a2055986f786943a1589"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed42.csv",
+      "sha256": "fce47bc3e84b27f7d9d0bfb4bd506f3f9e927fa31caa4fba760de34439e9212c",
+      "sha256_after_migration": "fce47bc3e84b27f7d9d0bfb4bd506f3f9e927fa31caa4fba760de34439e9212c"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed42.npz",
+      "sha256": "55a281df022443ece3d7135df0b79b4e4325bfcf344ddf854b19d2c716c4fda6",
+      "sha256_after_migration": "55a281df022443ece3d7135df0b79b4e4325bfcf344ddf854b19d2c716c4fda6"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed7.csv",
+      "sha256": "be9a0936379172c98c8019bcfc7ac7f2f6d9757a5abf182241e663d67fe3fc71",
+      "sha256_after_migration": "be9a0936379172c98c8019bcfc7ac7f2f6d9757a5abf182241e663d67fe3fc71"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_group_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_group_seed7.npz",
+      "sha256": "cf1c2884ad99d3be33b373b7e82eeb900af7a838eca9e02ebc7c8514a4769968",
+      "sha256_after_migration": "cf1c2884ad99d3be33b373b7e82eeb900af7a838eca9e02ebc7c8514a4769968"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed123.csv",
+      "sha256": "68a34b01b7fa09df4768d6fe2f5202d6d69d3f8597eaa559004210ae2ca0170b",
+      "sha256_after_migration": "68a34b01b7fa09df4768d6fe2f5202d6d69d3f8597eaa559004210ae2ca0170b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed123.npz",
+      "sha256": "9d9711a5d7cae1a92b7f3b6dd4b29cfd3fc9cf0f6e2e7e5df2539c75082fc63e",
+      "sha256_after_migration": "9d9711a5d7cae1a92b7f3b6dd4b29cfd3fc9cf0f6e2e7e5df2539c75082fc63e"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed42.csv",
+      "sha256": "734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968",
+      "sha256_after_migration": "734b11443e3565aa174b70b46274ed55924853c75b25b83f7ab02a8dcb643968"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed42.npz",
+      "sha256": "9cd262f10665f9e3d79774f55d154e76d409518a58ddf1732a0ab958d3f071ce",
+      "sha256_after_migration": "9cd262f10665f9e3d79774f55d154e76d409518a58ddf1732a0ab958d3f071ce"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed7.csv",
+      "sha256": "6273998197e292640954ccad7fb58434a750eb99c1d1bff3a62f4fe0daf79791",
+      "sha256_after_migration": "6273998197e292640954ccad7fb58434a750eb99c1d1bff3a62f4fe0daf79791"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_original_checkpoint_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_original_checkpoint_seed7.npz",
+      "sha256": "2ce531aa42bf5fd19789d173790a19d8de81bb687cec7831a4f21dcd52affd19",
+      "sha256_after_migration": "2ce531aa42bf5fd19789d173790a19d8de81bb687cec7831a4f21dcd52affd19"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed123.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed123.csv",
+      "sha256": "ae1f05f7062e92b79682b0d280ea4f9c0992ec5720d26c900e559102ee5f5347",
+      "sha256_after_migration": "ae1f05f7062e92b79682b0d280ea4f9c0992ec5720d26c900e559102ee5f5347"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed123.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed123.npz",
+      "sha256": "ac95dd714f13b78d5093887b29797393ab23a1f0327dfd9765ca1962ff668ae9",
+      "sha256_after_migration": "ac95dd714f13b78d5093887b29797393ab23a1f0327dfd9765ca1962ff668ae9"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed42.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed42.csv",
+      "sha256": "800ad37891b729134dcbb5826d9dfc928a35d5bbefd3e170da2ac0d535a44a66",
+      "sha256_after_migration": "800ad37891b729134dcbb5826d9dfc928a35d5bbefd3e170da2ac0d535a44a66"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed42.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed42.npz",
+      "sha256": "7ac4d92d494097a8f75f9800cf670050c55c97a64cd98e829bf7d4c06b6caf29",
+      "sha256_after_migration": "7ac4d92d494097a8f75f9800cf670050c55c97a64cd98e829bf7d4c06b6caf29"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed7.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed7.csv",
+      "sha256": "c73db2cfc108e53417f6e28b5f0959f41ad02b8de82749da698e170dbaff87f7",
+      "sha256_after_migration": "c73db2cfc108e53417f6e28b5f0959f41ad02b8de82749da698e170dbaff87f7"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/predictions/M3_random_seed7.npz",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/predictions/M3_random_seed7.npz",
+      "sha256": "25511dabc5a2e6a41cbe4b9599a89b1ec3fb85c9e641491d57a61b0fe5a451ed",
+      "sha256_after_migration": "25511dabc5a2e6a41cbe4b9599a89b1ec3fb85c9e641491d57a61b0fe5a451ed"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/run_manifest.csv",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/run_manifest.csv",
+      "sha256": "19dc4bb914dc033f4dca5861130b5a00f50cf99435f8a748ee04e33b4b40bc03",
+      "sha256_after_migration": "db77c2896a33b0dffd56a2c45221bbba8b2e3f64054f7847403890c5f7fdc5c3",
+      "reason": "Updated artifact path only; original retained in provenance/"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/run_metadata.json",
+      "new_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/run_metadata.json",
+      "sha256": "57f3f1261cd97400c272f2ff9f00cb0e8d6bdc46076d6247b847084a81238ffe",
+      "sha256_after_migration": "4caa035798b1709fd7fa4f3db52ed98f054494e7104f5bccaa74b0d12d4a5305",
+      "reason": "Updated artifact path only; original retained in provenance/"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/split_manifest.csv",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/split_manifest.csv",
+      "sha256": "72e796a6c72e69b81939f6439927b44691702593976bb0ebd78f353204d70b21",
+      "sha256_after_migration": "72e796a6c72e69b81939f6439927b44691702593976bb0ebd78f353204d70b21"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/split_summary.json",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/split_summary.json",
+      "sha256": "83f7e85ca07a1043d8b643dcbe60331cf036e26c850b8dfa5b0ab76f2729130d",
+      "sha256_after_migration": "83f7e85ca07a1043d8b643dcbe60331cf036e26c850b8dfa5b0ab76f2729130d"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/test_overlap_audit.csv",
+      "new_path": "M4/01_Data_dan_Etika_Data/outputs/test_overlap_audit.csv",
+      "sha256": "742a0208913498e58c8f9056c5237584c3a47c563037d16572183dddd9362672",
+      "sha256_after_migration": "742a0208913498e58c8f9056c5237584c3a47c563037d16572183dddd9362672"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/test_prediction_agreement.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/test_prediction_agreement.csv",
+      "sha256": "38779924e15dc9b8b1313b72ae5949f70ee020908abdcf0fdd77555ac9f1509a",
+      "sha256_after_migration": "38779924e15dc9b8b1313b72ae5949f70ee020908abdcf0fdd77555ac9f1509a"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/test_status.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/test_status.csv",
+      "sha256": "83aaa51ef2c32ff2f236dbd69c541457bc59319d8b30df4a73f841595e6d5c79",
+      "sha256_after_migration": "4796b057a07bcf7887e3e973718bca3314a2d51a5d16dbb2f1f5c3788be14421",
+      "reason": "Updated artifact path only; original retained in provenance/"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/test_translations.csv",
+      "new_path": "M4/02_Baseline_dan_Pipeline/outputs/test_translations.csv",
+      "sha256": "99741c300bc207fe7a42b232ca5b386a908e8300c506c921fcc50af5dcfb2952",
+      "sha256_after_migration": "99741c300bc207fe7a42b232ca5b386a908e8300c506c921fcc50af5dcfb2952"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/validation_ranks.csv",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/validation_ranks.csv",
+      "sha256": "aad6eff38bb124c417136ddae4f996dfcc76dfa2c5cfd07cc76991ad334f7c2b",
+      "sha256_after_migration": "aad6eff38bb124c417136ddae4f996dfcc76dfa2c5cfd07cc76991ad334f7c2b"
+    },
+    {
+      "old_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/comparison/verification.json",
+      "new_path": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/outputs/verification.json",
+      "sha256": "1b466d098c331503dab322eac1a070e0651114a880022be21dcf35ee65e6a52e",
+      "sha256_after_migration": "1b466d098c331503dab322eac1a070e0651114a880022be21dcf35ee65e6a52e"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+W1203 19:28:07.053000 36051 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 8681.29it/s]
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9001.62it/s]
+Encoder compatibility: {'image_max_abs': 1.0952353477478027e-06, 'text_max_abs': 4.172325134277344e-07}
+M2_B: reused matching captions, re-encoded 23 corrected captions
+M2_C: reused matching captions, re-encoded 23 corrected captions
+Test images 16/416
+Test images 32/416
+Test images 48/416
+Test images 64/416
+Test images 80/416
+Test images 96/416
+Test images 112/416
+Test images 128/416
+Test images 144/416
+Test images 160/416
+Test images 176/416
+Test images 192/416
+Test images 208/416
+Test images 224/416
+Test images 240/416
+Test images 256/416
+Test images 272/416
+Test images 288/416
+Test images 304/416
+Test images 320/416
+Test images 336/416
+Test images 352/416
+Test images 368/416
+Test images 384/416
+Test images 400/416
+Test images 416/416
+Test text embeddings: M2_A
+Test text embeddings: M2_B
+Test text embeddings: M2_C
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]Loading weights: 100%|██████████| 258/258 [00:00<00:00, 64274.79it/s]
+MT 32/184
+MT 64/184
+MT 96/184
+MT 128/184
+MT 160/184
+MT 184/184
+M2_A default seed=42: trained 1.0s; validation and test predictions saved
+M2_A default seed=123: trained 0.9s; validation and test predictions saved
+M2_A default seed=7: trained 0.9s; validation and test predictions saved
+M2_B default seed=42: trained 0.6s; validation and test predictions saved
+M2_B default seed=123: trained 0.6s; validation and test predictions saved
+M2_B default seed=7: trained 0.6s; validation and test predictions saved
+M2_C default seed=42: trained 0.9s; validation and test predictions saved
+M2_C default seed=123: trained 1.0s; validation and test predictions saved
+M2_C default seed=7: trained 1.0s; validation and test predictions saved
+M3 default seed=42: trained 0.5s; validation and test predictions saved
+M3 default seed=123: trained 0.6s; validation and test predictions saved
+M3 default seed=7: trained 0.6s; validation and test predictions saved
+M2_A group seed=42: trained 1.3s; validation and test predictions saved
+M2_A group seed=123: trained 2.0s; validation and test predictions saved
+M2_A group seed=7: trained 2.9s; validation and test predictions saved
+M2_B group seed=42: trained 0.6s; validation and test predictions saved
+M2_B group seed=123: trained 0.6s; validation and test predictions saved
+M2_B group seed=7: trained 0.5s; validation and test predictions saved
+M2_C group seed=42: trained 1.0s; validation and test predictions saved
+M2_C group seed=123: trained 1.0s; validation and test predictions saved
+M2_C group seed=7: trained 1.3s; validation and test predictions saved
+M3 group seed=42: trained 0.7s; validation and test predictions saved
+M3 group seed=123: trained 0.6s; validation and test predictions saved
+M3 group seed=7: trained 0.6s; validation and test predictions saved
+M2_A random seed=42: trained 0.9s; validation and test predictions saved
+M2_A random seed=123: trained 0.9s; validation and test predictions saved
+M2_A random seed=7: trained 1.7s; validation and test predictions saved
+M2_B random seed=42: trained 0.6s; validation and test predictions saved
+M2_B random seed=123: trained 0.7s; validation and test predictions saved
+M2_B random seed=7: trained 2.7s; validation and test predictions saved
+M2_C random seed=42: trained 1.9s; validation and test predictions saved
+M2_C random seed=123: trained 1.2s; validation and test predictions saved
+M2_C random seed=7: trained 1.0s; validation and test predictions saved
+M3 random seed=42: trained 0.7s; validation and test predictions saved
+M3 random seed=123: trained 0.7s; validation and test predictions saved
+M3 random seed=7: trained 0.8s; validation and test predictions saved
+Imported and reproduced M2_A original checkpoint seed=42
+Imported and reproduced M2_A original checkpoint seed=123
+Imported and reproduced M2_A original checkpoint seed=7
+Imported and reproduced M2_B original checkpoint seed=42
+Imported and reproduced M2_B original checkpoint seed=123
+Imported and reproduced M2_B original checkpoint seed=7
+Imported and reproduced M2_C original checkpoint seed=42
+Imported and reproduced M2_C original checkpoint seed=123
+Imported and reproduced M2_C original checkpoint seed=7
+Imported and reproduced M3 original checkpoint seed=42
+Imported and reproduced M3 original checkpoint seed=123
+Imported and reproduced M3 original checkpoint seed=7
+Comparison complete: 36 controlled runs + 12 original checkpoints.

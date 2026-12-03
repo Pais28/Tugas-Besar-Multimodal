@@ -1,0 +1,37 @@
+{
+  "completed_at_jakarta": "2026-12-03T19:29:04.762042+07:00",
+  "python": "3.13.15 (v3.13.15:4061bc4c35f, Aug  5 2026, 09:08:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "sentence_transformers": "6.3.0",
+  "transformers": "5.23.0",
+  "sklearn": "1.9.1",
+  "device": "cpu",
+  "torch_threads": 4,
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "split_seed": 42,
+  "n_controlled_runs": 36,
+  "n_imported_checkpoints": 12,
+  "test_ground_truth": false,
+  "script_sha256": "5bf974987e971c96c0399eec49b89844128b6e20a4553ac1586a0877e9e5dfde",
+  "source_notebook_sha256": {
+    "M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_a_linear_projection.ipynb": "90338df41359b92860bd4c73cba1886d12d3b377e0ef85fcd31a17f9966b7f58",
+    "M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_b_residual_bottleneck.ipynb": "185ef5156f183d2d9635dbda4b04d36277ffc7ccfa5926e114e31d56bfedaad1",
+    "M2/03_Eksperimen_Penyejajaran_Fusi/TUNE_EXPERIMENT/variant_c_linear_proj_residual_bn.ipynb": "0f684d76ae47d7d6ce31dc67d28b942468750f9659e855b228fc3be196abf2e2",
+    "M3/03_Eksperimen_Penyejajaran_Fusi/01_final_run_dual_target_mt_fusion.ipynb": "7f8b8d31833feb3321051414276968f45495e4688289b90c0725fe3d0697a588"
+  },
+  "dataset_sha256": {
+    "M3/01_Data_dan_Etika_Data/train.csv": "00903f03a7eac1f454987d02254947776dbddc948656deb5bccc8d2236dd9a64",
+    "M3/01_Data_dan_Etika_Data/val.csv": "aec09180168ac00a7cc5f5354d534561b379d0ab7568b1d31646b002c3357a63",
+    "M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/train.csv": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+    "M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/val.csv": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe",
+    "bundle-test/galeri-test.csv": "a120c5acaf93d20821e9003ce4e3bdb932edbf0284cc64577cac5ba417668fac",
+    "bundle-test/kueri-test.csv": "85af6235fd02cd829bcb329dab77c29a00b38b4be405f1345844d16e678d6f92"
+  },
+  "script_path": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/provenance/compare_m2_m3.py"
+}

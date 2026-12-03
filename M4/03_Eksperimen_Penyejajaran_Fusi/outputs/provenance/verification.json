@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "controlled_runs": 36,
+  "imported_checkpoints": 12,
+  "metric_rows": 192,
+  "validation_rank_rows": 39456,
+  "prediction_files": 48,
+  "prediction_rows": 86880,
+  "max_original_metric_abs_diff": 0.0,
+  "checks": [
+    "disjoint image IDs",
+    "disjoint group categories",
+    "equal split sizes",
+    "strict checkpoint restore and config match",
+    "checkpoint and dataset hashes",
+    "saved ranks reproduce metrics",
+    "prediction order matches score matrix",
+    "valid query/gallery IDs and unique ranks",
+    "frozen English control",
+    "test metrics remain unavailable",
+    "metric identity/tie fixtures"
+  ]
+}

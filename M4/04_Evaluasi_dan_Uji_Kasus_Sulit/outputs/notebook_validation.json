@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "interpreter": "/Users/glutto/Documents/InformaticsEngineering/DeepMultimodalLearning/Final Project/m2/.venv/bin/python",
+  "training_mode": "reuse_existing_checkpoints",
+  "evaluation_mode": "executed_from_checkpoints",
+  "notebooks": [
+    {
+      "role": "01",
+      "notebook": "M4/01_Data_dan_Etika_Data/01_data_split_dan_audit.ipynb",
+      "code_cells_executed": 4,
+      "elapsed_seconds": 14.648133665992646,
+      "status": "passed"
+    },
+    {
+      "role": "02",
+      "notebook": "M4/02_Baseline_dan_Pipeline/01_konfigurasi_baseline_dan_fitur.ipynb",
+      "code_cells_executed": 5,
+      "elapsed_seconds": 1.9220270419900771,
+      "status": "passed"
+    },
+    {
+      "role": "03",
+      "notebook": "M4/03_Eksperimen_Penyejajaran_Fusi/01_training_dan_checkpoint.ipynb",
+      "code_cells_executed": 5,
+      "elapsed_seconds": 1.6636928750085644,
+      "status": "passed"
+    },
+    {
+      "role": "04",
+      "notebook": "M4/04_Evaluasi_dan_Uji_Kasus_Sulit/01_evaluasi_perbandingan_dan_test.ipynb",
+      "code_cells_executed": 6,
+      "elapsed_seconds": 7.674968915991485,
+      "notebook_sha256": "8e17dc7a47a6251dc65b612c064fc423d7e8cc4b94039458e2c4ab2ac75a8493",
+      "status": "passed"
+    }
+  ]
+}

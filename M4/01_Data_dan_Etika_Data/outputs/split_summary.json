@@ -1,0 +1,76 @@
+[
+  {
+    "scenario": "default",
+    "n_train": 2001,
+    "n_val": 274,
+    "category_overlap": [
+      "alat musik",
+      "arsitektur/bangunan",
+      "flora/fauna",
+      "kuliner",
+      "lain-lain",
+      "pakaian/tekstil",
+      "tarian",
+      "tempat/alam",
+      "transportasi",
+      "upacara/ritual",
+      "wayang/seni"
+    ],
+    "val_categories": [
+      "alat musik",
+      "arsitektur/bangunan",
+      "flora/fauna",
+      "kuliner",
+      "lain-lain",
+      "pakaian/tekstil",
+      "tarian",
+      "tempat/alam",
+      "transportasi",
+      "upacara/ritual",
+      "wayang/seni"
+    ],
+    "split_seed": 42
+  },
+  {
+    "scenario": "group",
+    "n_train": 2001,
+    "n_val": 274,
+    "category_overlap": [],
+    "val_categories": [
+      "flora/fauna",
+      "pakaian/tekstil",
+      "tempat/alam"
+    ],
+    "split_seed": 42
+  },
+  {
+    "scenario": "random",
+    "n_train": 2001,
+    "n_val": 274,
+    "category_overlap": [
+      "arsitektur/bangunan",
+      "flora/fauna",
+      "kuliner",
+      "lain-lain",
+      "pakaian/tekstil",
+      "tarian",
+      "tempat/alam",
+      "transportasi",
+      "upacara/ritual",
+      "wayang/seni"
+    ],
+    "val_categories": [
+      "arsitektur/bangunan",
+      "flora/fauna",
+      "kuliner",
+      "lain-lain",
+      "pakaian/tekstil",
+      "tarian",
+      "tempat/alam",
+      "transportasi",
+      "upacara/ritual",
+      "wayang/seni"
+    ],
+    "split_seed": 42
+  }
+]

@@ -1,0 +1,6 @@
+kind,test_image_id,pool_image_id,hamming_distance
+image_phash_le4_candidate,t0047,svl_142113408,4
+image_phash_le4_candidate,t0063,svl_144923955,0
+image_phash_le4_candidate,t0221,svl_144923956,0
+image_phash_le4_candidate,t0297,svl_142113442,2
+image_phash_le4_candidate,t0298,svl_141004106,4

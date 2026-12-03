@@ -1,0 +1,31 @@
+{
+  "n_pool": 2275,
+  "n_test_images": 416,
+  "pool_pair_counts": {
+    "caption_en_tfidf_ge090_candidate": 9,
+    "caption_id_tfidf_ge090_candidate": 13
+  },
+  "split_audit": [
+    {
+      "scenario": "default",
+      "cross_split_counts": {
+        "caption_id_tfidf_ge090_candidate": 2
+      }
+    },
+    {
+      "scenario": "group",
+      "cross_split_counts": {}
+    },
+    {
+      "scenario": "random",
+      "cross_split_counts": {
+        "caption_en_tfidf_ge090_candidate": 1,
+        "caption_id_tfidf_ge090_candidate": 2
+      }
+    }
+  ],
+  "test_overlap_counts": {
+    "image_phash_le4_candidate": 5
+  },
+  "note": "pHash <=4 and character TF-IDF cosine >=0.90 flag candidates; not proof of duplicates. Audit only; no test-driven selection or changes."
+}

@@ -1,0 +1,23 @@
+{
+  "controlled_csv_sources": [
+    {
+      "split": "train",
+      "path": "M3/01_Data_dan_Etika_Data/train.csv",
+      "rows": 2001,
+      "sha256": "00903f03a7eac1f454987d02254947776dbddc948656deb5bccc8d2236dd9a64"
+    },
+    {
+      "split": "val",
+      "path": "M3/01_Data_dan_Etika_Data/val.csv",
+      "rows": 274,
+      "sha256": "aec09180168ac00a7cc5f5354d534561b379d0ab7568b1d31646b002c3357a63"
+    }
+  ],
+  "controlled_pool_rows": 2275,
+  "image_root": "M1/02_Baseline_dan_Pipeline/bundle-mahasiswa",
+  "image_root_note": "Physical image storage only; controlled row/caption selection follows M3 CSVs.",
+  "legacy_M2_csv_root": "M1/02_Baseline_dan_Pipeline/bundle-mahasiswa",
+  "legacy_M3_csv_root": "M3/01_Data_dan_Etika_Data",
+  "test_root": "bundle-test",
+  "test_ground_truth_available": false
+}
