@@ -156,14 +156,14 @@ Temuan audit:
 )
 
 Berkas pengajuan memuat ranking top-10 untuk seluruh 12 kombinasi varian dan skenario
-(M2-A, M2-B, M2-C, dan M3 pada skenario default, group, dan random dengan seed 42), sehingga
-terdapat 21.720 baris untuk 181 kueri per kombinasi dan kolom varian menandai asal tiap prediksi.
-Prediksi utama kelompok adalah M3 dengan skenario default dan seed 42, sesuai pemilihan model pada
-skor validasi. Checksum sha256 berkas pengajuan adalah
-6ed7c06a2eb442d65d92183f73948be33a896aa9df728e6e24f5a76e40ee72e5 dan tercatat pada catatan
-status pengajuan. Ground truth test tidak tersedia, sehingga metrik test tidak dapat dihitung
-oleh kelompok dan tidak ada penyetelan yang dilakukan terhadap test. Skrip
-reproduksi (peran 2) dibekukan bersama manifest eksekusi agar Dosen Pengampu dapat
-menjalankannya ulang.
+(M2-A, M2-B, M2-C, dan M3 pada skenario default, group, dan random dengan seed 42), yaitu
+1.810 baris per kombinasi (181 kueri × 10 peringkat) atau 21.720 baris, dan kolom varian
+menandai asal tiap prediksi. Prediksi utama kelompok adalah M3 dengan skenario default dan
+seed 42, sesuai pemilihan model pada skor validasi. Checksum sha256 berkas pengajuan adalah
+6ed7c06a2eb442d65d92183f73948be33a896aa9df728e6e24f5a76e40ee72e5; checksum tiap prediksi
+per varian dan skenario tercatat pada catatan status pengajuan. Ground truth test tidak
+tersedia, sehingga metrik test tidak dapat dihitung oleh kelompok dan tidak ada penyetelan
+yang dilakukan terhadap test. Skrip reproduksi (peran 2) dibekukan bersama manifest eksekusi
+agar Dosen Pengampu dapat menjalankannya ulang.
 
 #atribusi-data
