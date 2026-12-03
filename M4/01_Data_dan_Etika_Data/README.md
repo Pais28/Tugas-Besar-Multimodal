@@ -1,9 +1,16 @@
 # M4 / 01 — Data dan etika
 
-Sumber data, split, distribusi kategori, hash gambar, kandidat caption mirip, dan audit overlap test.
+Menyiapkan split terkontrol dan memeriksa leakage sebelum training.
 
-Buka [01_data_split_dan_audit.ipynb](01_data_split_dan_audit.ipynb) dan jalankan sel berurutan. [Panduan M4](../README.md).
+| Item | Hasil |
+| --- | --- |
+| Pool | 2.275 pasangan dari CSV M3 |
+| Split per skenario | 2.001 train / 274 val |
+| Skenario | `default`, `group` (kategori), `random` |
+| Seed split | 42 |
+| Test | 416 gambar; ground truth tidak tersedia |
+| Audit | 0 kandidat pHash train–val; caption mirip: default 2, group 0, random 3 |
 
-Output utama di `outputs/`: split_manifest.csv, split_summary.json, data_sources.json, image_fingerprints.csv, leakage_audit.json, leakage_candidate_pairs.csv, test_overlap_audit.csv.
+Notebook: [01_data_split_dan_audit.ipynb](01_data_split_dan_audit.ipynb)
 
-Sumber CSV refit adalah M3/01 (2.001 train + 274 val); default/group/random masing-masing tetap 2.001/274. Checkpoint asli M2 dari data M1 merupakan jalur historis terpisah.
+Output utama: `split_manifest.csv`, `split_summary.json`, `data_sources.json`, `image_fingerprints.csv`, `leakage_audit.json`, `test_overlap_audit.csv`.

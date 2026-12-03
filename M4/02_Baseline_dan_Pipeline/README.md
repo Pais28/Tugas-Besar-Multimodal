@@ -1,9 +1,15 @@
 # M4 / 02 — Baseline dan pipeline
 
-Konfigurasi terbaik yang dibekukan, inventaris hasil lama, fitur bersama dan preprocessing test.
+Membekukan konfigurasi model, memvalidasi fitur, dan menyiapkan test.
 
-Buka [01_konfigurasi_baseline_dan_fitur.ipynb](01_konfigurasi_baseline_dan_fitur.ipynb) dan jalankan sel berurutan. [Panduan M4](../README.md).
+| Item | Hasil |
+| --- | --- |
+| Model | M2-A, M2-B, M2-C, M3 |
+| Fitur | Encoder beku; kompatibilitas image/text lulus |
+| Koreksi caption | 23 caption di-encode ulang |
+| Test | 181 kueri, 416 gambar |
+| Tuning | Konfigurasi diwarisi dari CV; tidak melihat test |
 
-Output utama di `outputs/`: frozen_best_configs.json, historical_metrics.csv, features.npz, features_manifest.json, test_translations.csv.
+Notebook: [01_konfigurasi_baseline_dan_fitur.ipynb](01_konfigurasi_baseline_dan_fitur.ipynb)
 
-Sumber CSV refit adalah M3/01 (2.001 train + 274 val); default/group/random masing-masing tetap 2.001/274. Checkpoint asli M2 dari data M1 merupakan jalur historis terpisah.
+Output utama: `frozen_best_configs.json`, `historical_metrics.csv`, `features.npz`, `features_manifest.json`, `test_translations.csv`.

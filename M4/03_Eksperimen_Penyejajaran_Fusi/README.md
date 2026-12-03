@@ -1,11 +1,16 @@
 # M4 / 03 — Eksperimen penyejajaran dan fusi
 
-Training 36 model atau pemakaian checkpoint tersimpan; tanpa evaluasi test.
+Menjalankan atau memuat 36 run terkontrol: 4 model × 3 split × 3 seed.
 
-Buka [01_training_dan_checkpoint.ipynb](01_training_dan_checkpoint.ipynb) dan jalankan sel berurutan. [Panduan M4](../README.md).
+| Item | Hasil |
+| --- | --- |
+| Model | M2-A, M2-B, M2-C, M3 |
+| Split | `default`, `group`, `random` |
+| Seed | 42, 123, 7 |
+| Data | 2.001 train / 274 val per run |
+| Checkpoint | 36 terkontrol + 12 checkpoint asli |
+| Mode default | `RETRAIN=False` (restore dan verifikasi) |
 
-Output utama di `outputs/`: checkpoints/, run_manifest.csv, run_metadata.json, migration_manifest.json, provenance/.
+Notebook: [01_training_dan_checkpoint.ipynb](01_training_dan_checkpoint.ipynb)
 
-Sumber CSV refit adalah M3/01 (2.001 train + 274 val); default/group/random masing-masing tetap 2.001/274. Checkpoint asli M2 dari data M1 merupakan jalur historis terpisah.
-
-`RETRAIN=False` memeriksa hasil training sebelumnya. `RETRAIN=True` melatih ulang dan mengganti checkpoint refit. Waktu/loss yang ditampilkan pada mode muat berasal dari training yang tercatat, bukan eksekusi training baru.
+Output utama: `checkpoints/`, `run_manifest.csv`, `run_metadata.json`, `migration_manifest.json`, `provenance/`.
