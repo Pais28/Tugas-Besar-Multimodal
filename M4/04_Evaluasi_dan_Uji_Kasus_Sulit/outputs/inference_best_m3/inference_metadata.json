@@ -1,0 +1,34 @@
+{
+  "executed_at_jakarta": "2026-12-04T08:10:57.291027+07:00",
+  "model": "M3",
+  "scenario": "random",
+  "seed": 42,
+  "selection_rule": "Maximum validation text_ID-to-image Recall@1 across 36 controlled runs; tie-break mAP@10. No selection from test outcomes.",
+  "selection_validation_metrics": {
+    "Recall@1": 0.4051094890510949,
+    "Recall@5": 0.656934306569343,
+    "Recall@10": 0.7773722627737226,
+    "mAP@10": 0.5138280616382807
+  },
+  "checkpoint": "M4/03_Eksperimen_Penyejajaran_Fusi/outputs/checkpoints/M3_random_seed42.pt",
+  "checkpoint_sha256": "4ac15b45d42e202e29d51185ad16c054239dbbdb3e3548b2481be57d422f88e7",
+  "frozen_features_reused": true,
+  "features_sha256": "736051727d5d952c82183de3fc6c48e1a6f39d7ec72f5e20a214c8940c3fe499",
+  "test_image_sha256_checks_passed": 416,
+  "n_queries": 181,
+  "n_gallery": 416,
+  "n_top10_rows": 1810,
+  "fresh_adapter_fusion_scoring_seconds": 0.022988750017248094,
+  "output_csv_sha256": "800ad37891b729134dcbb5826d9dfc928a35d5bbefd3e170da2ac0d535a44a66",
+  "matches_previous_prediction_csv": true,
+  "test_metrics": {
+    "Recall@1": null,
+    "Recall@5": null,
+    "Recall@10": null,
+    "mAP@10": null
+  },
+  "test_ground_truth_available": false,
+  "script_sha256": "2d27c6b38ebfdea67f7038e8b867080c4cbbb8dfb0eaab4f423045169bfe3773",
+  "torch_version": "2.15.0",
+  "note": "Local experiment only; does not replace or submit the group LMS prediction file."
+}
