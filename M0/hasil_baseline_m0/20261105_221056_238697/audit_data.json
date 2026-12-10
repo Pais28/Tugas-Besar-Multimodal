@@ -1,0 +1,14 @@
+{
+  "n_val": 275,
+  "val_csv_sha256": "dd3d312f3658e3446954c150fcc4c891da05d574fb51b631d00b31f7da216ebe",
+  "duplicate_caption_id": 1,
+  "duplicate_caption_en": 1,
+  "n_train": 2072,
+  "train_id_overlap": 0,
+  "train_path_overlap": 0,
+  "audit_scope": "schema, IDs, paths, exact captions, validation image decoding; not semantic leakage",
+  "train_csv_sha256": "7f89c39503db0d6e1133374395f12efb5362c2105f594b619d65dd10ae948829",
+  "shared_exact_caption_id": 10,
+  "shared_exact_caption_en": 10,
+  "data_fingerprint": "5ccc8945db36a2a90a6c85be3c6fbbf03589f9a77bac07e13bb7eaed316ffd50"
+}

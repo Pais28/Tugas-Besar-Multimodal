@@ -1,0 +1,9 @@
+{
+  "run_id": "20261105_221056_238697",
+  "finished_at_jakarta": "2026-11-05T22:20:01.007143+07:00",
+  "synthetic_completed": true,
+  "seavl_completed": true,
+  "seed": 42,
+  "notebook_outputs": "Simpan notebook melalui File > Download > Download .ipynb",
+  "attribution": "Data: SEA-VL / SEACrowd / KORIKA-AI; KORIKA-AI/sea-vl_crowdsourcing_id, turunan SEACrowd/sea-vl_crowdsourcing. Cahyawijaya et al. (2025), Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia. ACL. CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
+}

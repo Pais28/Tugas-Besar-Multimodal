@@ -32,7 +32,12 @@ uv run jupyter lab
 Semua perintah berikut dijalankan dari root repository kecuali disebutkan lain.
 
 - [M0](M0/)
-  - Tidak ada berkas eksekusi (hanya kerangka folder).
+  - [baseline_m0_peran2.ipynb](M0/baseline_m0_peran2.ipynb)
+    - Tujuan: Menjalankan reproduksi Lembar Kerja 09 (Bagian A: eksperimen sintetis Procrustes, `N=6`, `DIM=4`, `SEED = 42`, `TAU = 0.10`) dan baseline proyek encoder beku CLIP (`clip-ViT-B-32` dan `clip-ViT-B-32-multilingual-v1`) pada 275 pasangan `val.csv` SEA-VL (Bagian B: InfoNCE simetris, metrik 4 arah, language gap, dan contoh retrieval).
+    - Cara jalan:
+      - Sintetis saja (Bagian A): ubah `RUN_SEAVL = False` pada sel konfigurasi, lalu jalankan `cd M0 && uv run jupyter nbconvert --to notebook --execute --inplace baseline_m0_peran2.ipynb`.
+      - Lengkap (Bagian A + B pada CPU): biarkan `RUN_SEAVL = True`, arahkan `DATA_DIR = "../M1/02_Baseline_dan_Pipeline/bundle-mahasiswa"` pada sel konfigurasi (atau jalankan melalui `uv run jupyter lab`), lalu eksekusi seluruh sel berurutan dari folder `M0/`.
+    - Hasil: Tersimpan di [`M0/hasil_baseline_m0/`](M0/hasil_baseline_m0/) (run `20261105_212734_139238/`, `20261105_221056_238697/`, `cache_embedding/`, dan arsip `hasil_baseline_20261105_221056_238697.zip`), meliputi `ringkasan_M0.txt`, `m0_sintetis.csv`, `m0_pengaruh_suhu.csv`, `baseline_val_empat_arah.csv`, `baseline_val_infonce_simetris.csv`, `language_gap.csv`, `contoh_retrieval_ID.png`, `prediksi_top10_val.csv`, `lingkungan_awal.json`, dan `status_run.json`.
 
 - [M1](M1/)
   - [02_Baseline_dan_Pipeline](M1/02_Baseline_dan_Pipeline/)
@@ -140,3 +145,42 @@ Input test berada di `bundle-test/` (`kueri-test.csv`: 181 kueri, `galeri-test.c
    - Berkas pengajuan: `M4/m4-lms/hasil_test_kelompok_07.csv`
 
 Ground truth test privat tidak tersedia sehingga Recall/mAP test bernilai `N/A`; validasi yang dijalankan memeriksa format CSV, kecocokan ID kueri/galeri, dan 1.810 baris top-10 (181 kueri x 10).
+
+## Eksekusi End-to-End pada CPU
+
+Seluruh dependensi di `pyproject.toml` dikonfigurasi menggunakan PyTorch CPU-only (`pytorch-cpu`). Untuk menjalankan ulang seluruh alur secara berurutan dari `M1` hingga `M4` pada CPU (`CUDA_VISIBLE_DEVICES=""`):
+
+```bash
+uv sync
+uv run python scripts/run_end_to_end_cpu.py
+```
+
+Opsi tambahan:
+
+- Validasi path dan lihat urutan perintah tanpa menjalankan eksekusi:
+  ```bash
+  uv run python scripts/run_end_to_end_cpu.py --dry-run
+  ```
+- Jalankan milestone tertentu saja (misalnya `M3` dan `M4`):
+  ```bash
+  uv run python scripts/run_end_to_end_cpu.py --milestones M3 M4
+  ```
+
+## Penetapan Seed (Reproducibility)
+
+Seluruh proses pembagian data, tuning, dan pelatihan menggunakan seed tetap berikut:
+
+- **M0:** `SEED = 42` pada `M0/baseline_m0_peran2.ipynb` (Bagian A sintetis dan Bagian B baseline validasi SEA-VL).
+- **M1:** `SEED = 42` pada `M1/02_Baseline_dan_Pipeline/baseline_pipeline_m1_fix.ipynb`.
+- **M2:** `SEEDS = [42, 123, 7]` untuk pelatihan 3 varian adapter (`M2/02` dan `M2/03`), serta `seed = 42` pada eksplorasi Sobol 6D dan 5-Fold CV tuning (`M2/03`).
+- **M3:** `seed = 42` untuk Stratified 5-Fold CV dan tuning (`M3/02`), serta `SEEDS = [42, 123, 7]` untuk pelatihan final 3 seed (`M3/03`) dan evaluasi (`M3/04`).
+- **M4:** `SPLIT_SEED = 42` untuk pembagian split terkontrol (`default`, `group`, `random`), `SEEDS = [42, 123, 7]` untuk 36 run terkontrol (`scripts/compare_m2_m3.py` dan `M4/01`–`M4/04`), serta checkpoint `M3_random_seed42` untuk inferensi `bundle-test/`.
+
+## Atribusi Dataset dan Lisensi
+
+Dataset yang digunakan merupakan turunan **SEA-VL Indonesian subset**:
+
+- **Dataset sumber:** `KORIKA-AI/sea-vl_crowdsourcing_id` (subset Indonesia dari `SEACrowd/sea-vl_crowdsourcing`)
+- **Lisensi:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**) — https://creativecommons.org/licenses/by-sa/4.0/
+- **Sitasi:** Cahyawijaya et al., *Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia*, ACL 2025.
+- **Ketentuan:** Wajib mencantumkan atribusi (SEA-VL / SEACrowd / KORIKA-AI dan sitasi paper di atas), mendistribusikan hasil turunan di bawah lisensi **CC BY-SA 4.0** yang sama (*ShareAlike*), dan tidak menambahkan pembatasan hukum tambahan. Detail modifikasi lokal tercantum di [`M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/ATTRIBUTION.md`](M1/02_Baseline_dan_Pipeline/bundle-mahasiswa/ATTRIBUTION.md) dan [`bundle-test/ATTRIBUTION.md`](bundle-test/ATTRIBUTION.md).
